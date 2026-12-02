@@ -5,8 +5,7 @@ title: "Meet the team"
 permalink: /TheTeam/
 
 ---
-
-<p class="intro">This story would not exist without every author who contributed to this work. Coming from different backgrounds but united by a passion for data analysis and storytelling, we turned millions of Reddit comments into a story about how toxicity spreads.</p>
+<p class="intro" style="text-align: left !important; max-width: none; margin: 1rem 0 2rem;">This story would not exist without every author who contributed to this work. Coming from different backgrounds but united by a passion for data analysis and storytelling, we turned millions of Reddit comments into a story about how toxicity spreads.</p>
 
 <style>
 .intro { text-align: left; margin: 1rem 0 2rem; } 
