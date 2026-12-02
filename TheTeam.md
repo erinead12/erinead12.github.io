@@ -7,6 +7,7 @@ permalink: /TheTeam/
 <p class="intro">This story would not exist without every author who contributed to this work. Coming from different backgrounds but united by a passion for data analysis and storytelling, we turned millions of Reddit comments into a story about how toxicity spreads.</p>
 
 <style>
+h1 { text-align: center; }
 .intro { text-align: center; max-width: 600px; margin: 1rem auto 2rem; } 
   
 .team { display: flex; flex-wrap: wrap; justify-content: center; margin: 2rem 0; }
