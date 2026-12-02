@@ -3,9 +3,12 @@ layout: page
 title: "Meet the team"
 permalink: /TheTeam/
 ---
-<p class="intro"> This story would not exist without every author who contributed to this work. Coming from different backgrounds but united by a passion for data analysis and storytelling, they turned millions of Reddit comments into a story about how toxicity spreads..
+
+<p class="intro">This story would not exist without every author who contributed to this work. Coming from different backgrounds but united by a passion for data analysis and storytelling, we turned millions of Reddit comments into a story about how toxicity spreads.</p>
+
 <style>
-.intro { text-align: center; max-width: 600px; margin: 1rem auto 2rem; }
+.intro { text-align: center; max-width: 600px; margin: 1rem auto 2rem; } 
+  
 .team { display: flex; flex-wrap: wrap; justify-content: center; margin: 2rem 0; }
 .member { flex: 0 1 33.333%; box-sizing: border-box; padding: 2rem 1rem; text-align: center; border: 1px solid #e3e3e3; margin: -1px 0 0 -1px; }
 .avatar { width: 64px; height: 64px; border-radius: 50%; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; overflow: hidden; }
