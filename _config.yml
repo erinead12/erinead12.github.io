@@ -84,14 +84,13 @@ defaults:
 
 # 7. Site settings
 encoding: utf-8 # Make sure the encoding is right
-lang: en-fr # Set the site language
+lang: fr # Set the site language
 title: "Portrait of a Subreddit on Fire" # Site name or title, also used in jekyll-seo-tag
 logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
 description: "This website shows the datastory of portrait of a Subreddit on Fire" # Site description and default description, also used in jekyll-seo-tag
 url: "https://erinead12.github.io" # Site url, also used in jekyll-seo-tag
 baseurl: ""
-repo: ""https://github.com/epfl-ada/ada2026-ada-2026-project-group-20""
-email: "erine.alvinodemolis@epfl.ch"
+repo: "https://github.com/epfl-ada/ada2026-ada-2026-project-group-20"
 # disqus: "alembic-1" # Blog post comments, uncomment the option and set the site ID from your Disqus account
 # date_format: "%-d %B %Y" # Blog post date formatting using placeholder formatting
 # google_analytics: ""
@@ -126,7 +125,7 @@ navigation_footer:
 - title: Created by LesAdarchistes
   url: https://github.com/epfl-ada/ada2026-ada-2026-project-group-20
 
-
+social_links:
   GitHub: https://github.com/epfl-ada/ada2026-ada-2026-project-group-20
   link: https://epfl-ada.github.io/teaching/fall2026/cs401/
   
