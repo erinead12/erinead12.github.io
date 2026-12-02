@@ -87,7 +87,7 @@ encoding: utf-8 # Make sure the encoding is right
 lang: en-fr # Set the site language
 title: "Portrait of a Subreddit on Fire" # Site name or title, also used in jekyll-seo-tag
 logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
-description: "Datastory of portrait of a Subreddit on Fire" # Site description and default description, also used in jekyll-seo-tag
+description: "This website shows the datastory of portrait of a Subreddit on Fire" # Site description and default description, also used in jekyll-seo-tag
 url: "https://erinead12.github.io" # Site url, also used in jekyll-seo-tag
 baseurl: ""
 repo: ""https://github.com/epfl-ada/ada2026-ada-2026-project-group-20""
