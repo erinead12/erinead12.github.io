@@ -3,6 +3,7 @@ layout: page
 title: "Meet the team"
 permalink: /TheTeam/
 ---
+This story would not exist without every author who contributed to this work. Coming from different backgrounds but united by a passion for data analysis and storytelling, they turned a raw dataset into a compelling narrative.
 
 <style>
 .team { display: flex; flex-wrap: wrap; justify-content: center; margin: 2rem 0; }
