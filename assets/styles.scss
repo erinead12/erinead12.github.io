@@ -5,3 +5,9 @@ styles: true
 
 @import "alembic";
 
+header a, nav a {
+  color: #ff4500 !important;
+}
+header a:hover, nav a:hover {
+  color: #c43500 !important;
+}
