@@ -4,3 +4,10 @@ styles: true
 ---
 
 @import "alembic";
+html, body {
+  cursor: url('/assets/img/reddit-cursor.png') 16 16, auto;
+}
+
+a, button, [role="button"], input[type="submit"] {
+  cursor: url('/assets/img/reddit-cursor.png') 16 16, pointer;
+}
