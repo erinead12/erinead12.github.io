@@ -1,10 +1,9 @@
 ---
-layout: home
 title: "Portrait of a Subreddit on Fire"
 feature_text: |
   ## Portrait of a Subreddit on Fire
   How toxicity propagates
-feature_image: "/assets/flames.jpg"
+feature_image: "/assets/img/flames.jpg"
 excerpt: "A data story about how toxicity spreads on Reddit"
 ---
 
