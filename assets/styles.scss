@@ -4,10 +4,4 @@ styles: true
 ---
 
 @import "alembic";
-html, body {
-  cursor: url('/assets/logo (1).png') 16 16, auto;
-}
 
-a, button, [role="button"], input[type="submit"] {
-  cursor: url('/assets/logo (1).png') 16 16, pointer;
-}
