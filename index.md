@@ -1,9 +1,9 @@
 ---
-title: "Portrait of a Subreddit on Fire"
+title: "Portrait of a Subreddit on Fire: How Toxicity Propagates"
 feature_text: |
   ## Portrait of a Subreddit on Fire
   How toxicity propagates
-feature_image: "/assets/img/flames.jpg"
+feature_image: "/assets/flames.jpg"
 excerpt: "A data story about how toxicity spreads on Reddit"
 ---
 
