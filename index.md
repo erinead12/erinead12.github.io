@@ -1,10 +1,11 @@
 ---
-title: "Portrait of a Subreddit on Fire: How Toxicity Propagates"
+layout: home
+title: "Portrait of a Subreddit on Fire"
 feature_text: |
-  ## Alembic
-  A Jekyll boilerplate theme designed to be a starting point for any Jekyll website
-feature_image: "https://picsum.photos/1300/400?image=989"
-excerpt: "Alembic is a starting point for [Jekyll](https://jekyllrb.com/) projects. Rather than starting from scratch, this boilerplate is designed to get the ball rolling immediately. Install it, configure it, tweak it, push it."
+  ## Portrait of a Subreddit on Fire
+  How toxicity propagates
+feature_image: "/assets/flames.jpg"
+excerpt: "A data story about how toxicity spreads on Reddit"
 ---
 
 Alembic is a starting point for [Jekyll](https://jekyllrb.com/) projects. Rather than starting from scratch, this boilerplate is designed to get rolling immediately. Install it, configure it, tweak it, push it.
