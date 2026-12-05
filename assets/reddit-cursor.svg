@@ -11,6 +11,6 @@
   <!-- eyes -->
   <circle cx="12.6" cy="17" r="1.4" fill="#FF4500"/>
   <circle cx="19.4" cy="17" r="1.4" fill="#FF4500"/>
-  <!-- smile -->
-  <path d="M12.6 20.6c2 1.4 4.8 1.4 6.8 0" fill="none" stroke="#FF4500" stroke-width="1" stroke-linecap="round"/>
+  <!-- frown (upside-down smile) -->
+  <path d="M12.6 21.8c2-1.4 4.8-1.4 6.8 0" fill="none" stroke="#FF4500" stroke-width="1" stroke-linecap="round"/>
 </svg>
