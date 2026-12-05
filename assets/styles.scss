@@ -4,3 +4,14 @@ styles: true
 ---
 
 @import "alembic";
+
+// Titre de l'image d'en-tête en blanc
+.feature {
+  // Curseur logo Reddit au survol de l'image (16 16 = centre du logo)
+  cursor: url("{{ '/assets/reddit-cursor.svg' | relative_url }}") 16 16, auto;
+
+  h1, h2, h3, p {
+    color: $white;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .6);
+  }
+}
