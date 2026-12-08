@@ -15,3 +15,80 @@ styles: true
     text-shadow: 0 2px 8px rgba(0, 0, 0, .6);
   }
 }
+
+// Smaller margins on the sides of the site
+.container {
+  width: 94%;
+  max-width: 1500px;
+}
+
+.content {
+  width: 100%;
+}
+
+// Research questions shown as image cards
+#research-questions {
+  text-align: center;
+}
+
+.typeset .questions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2rem 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: flex-end;
+    box-sizing: border-box;
+    min-height: 20rem;
+    margin: 0;
+    padding: 1.5rem;
+    border-radius: 16px;
+    // Dark veil on top of the image, so the text stays readable
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, .65)), url("{{ '/assets/flames.jpg' | relative_url }}");
+    background-color: #000;
+    background-size: 100% 100%, 300% auto;
+    color: $white;
+    font-family: "Merriweather", serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, .9);
+  }
+
+  // No list numbers
+  li::before { content: none; }
+
+  // Each card shows a different part of the image
+  li:nth-child(1) { background-position: 0 0, 10% 45%; }
+  li:nth-child(2) { background-position: 0 0, 40% 60%; }
+  li:nth-child(3) { background-position: 0 0, 85% 25%; }
+  li:nth-child(4) { background-position: 0 0, 25% 75%; }
+  li:nth-child(5) { background-position: 0 0, 65% 70%; }
+  li:nth-child(6) { background-position: 0 0, 100% 60%; }
+  li:nth-child(7) { background-position: 0 0, 50% 70%; background-size: 100% 100%, cover; }
+
+  // The last card fills its row
+  li:last-child {
+    grid-column: 1 / -1;
+    min-height: 12rem;
+  }
+
+  // One card per row on small screens
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+
+    li { min-height: 14rem; }
+  }
+}
+
+// Image credit at the very bottom of every page
+.image-credit {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  text-align: center;
+  font-size: 1rem;
+}
