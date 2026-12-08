@@ -92,3 +92,45 @@ styles: true
   text-align: center;
   font-size: 1rem;
 }
+
+// Summary in a centered orange box
+.typeset .summary {
+  box-sizing: border-box;
+  max-width: 32rem;
+  margin: 0 auto 2rem;
+  padding: 1rem 2rem 1.5rem;
+  border-radius: 16px;
+  background: $accentColour;
+  text-align: center;
+
+  h2,
+  li,
+  a {
+    color: $white;
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+  }
+
+  // Keep each number next to its link
+  li {
+    margin: 0;
+    font-weight: 700;
+  }
+
+  li::before {
+    position: static;
+    width: auto;
+    margin: 0 .5rem 0 0;
+  }
+
+  a {
+    background-image: none;
+    text-decoration: underline;
+    text-shadow: none;
+
+    &:hover { color: #000; }
+  }
+}
