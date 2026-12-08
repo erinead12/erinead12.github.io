@@ -1,3 +1,52 @@
-<a class="logo" href="{{ site.baseurl }}/">
+<a class="logo" id="logo" href="{{ site.baseurl }}/">
   <img src="{{ site.baseurl }}{{ site.logo }}" alt="{{ site.title | append: ' logo' }}"/>
 </a>
+
+<!-- Pop-up that looks like a Reddit post, opened by clicking on the logo -->
+<dialog class="reddit-post" id="reddit-post" aria-labelledby="reddit-post-title">
+  <div class="reddit-post__content">
+    <div class="reddit-post__top">
+      <img src="{{ site.baseurl }}{{ site.logo }}" alt="" width="36" height="36">
+      <span><strong>u/LesAdarchistes</strong> • just now</span>
+      <form method="dialog"><button class="reddit-post__close" aria-label="Close">✕</button></form>
+    </div>
+    <p class="reddit-post__title" id="reddit-post-title">Welcome to our ADA website</p>
+    <div class="reddit-post__actions" aria-hidden="true">
+      <span>⬆ Vote ⬇</span>
+      <span>💬 Comment</span>
+      <span>➦ Share</span>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  const logo = document.getElementById("logo");
+  const post = document.getElementById("reddit-post");
+  let timer;
+
+  // Clicking on the logo opens the pop-up instead of going to the home page
+  logo.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    post.showModal();
+    // Close the pop-up after 10 seconds (10000 milliseconds)
+    timer = setTimeout(() => post.close(), 10000);
+  });
+
+  // Clicking outside the post closes it
+  post.addEventListener("click", event => {
+    if (event.target === post) post.close();
+  });
+
+  // Once the pop-up is closed, go back to the home page
+  post.addEventListener("close", () => {
+    clearTimeout(timer);
+    if (location.pathname === logo.pathname) {
+      window.scrollTo(0, 0); // Already on the home page: go back to the top
+    } else {
+      location.href = logo.href;
+    }
+  });
+})();
+</script>
