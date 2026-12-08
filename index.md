@@ -8,11 +8,16 @@ hide_title: true
 excerpt: "A data story about how toxicity spreads on Reddit"
 ---
 
+<div class="summary" markdown="1">
+
 ## Summary {#summary}
 
 1. [Introduction](#introduction)
 2. [Research questions](#research-questions)
-3. [Main story]({{ "/DataStory/" | relative_url }}#main-story)
+3. [Data presentation]({{ "/DataPresentation/" | relative_url }})
+4. [Main story]({{ "/DataStory/" | relative_url }}#main-story)
+
+</div>
 
 ## Introduction {#introduction}
 
@@ -32,4 +37,4 @@ Our goal is to discover how a subreddit's popularity depends on different factor
   <li>Does toxic language spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?</li>
 </ol>
 
-[Read the main story →]({{ "/DataStory/" | relative_url }}#main-story)
+[Discover the data →]({{ "/DataPresentation/" | relative_url }})
