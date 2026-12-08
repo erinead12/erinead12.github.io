@@ -134,3 +134,70 @@ styles: true
     &:hover { color: #000; }
   }
 }
+
+// Pop-up that looks like a Reddit post
+.reddit-post {
+  width: 90%;
+  max-width: 520px;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: $white;
+  color: #1a1a1b;
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .4);
+
+  // Dark background behind the post
+  &::backdrop { background: rgba(0, 0, 0, .6); }
+}
+
+.reddit-post__content { padding: 20px; }
+
+.reddit-post__top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #576f76;
+  font-size: 14px;
+
+  strong { color: #1a1a1b; font-weight: 700; }
+  form { margin-left: auto; }
+}
+
+.reddit-post__close {
+  padding: 0;
+  line-height: 36px;
+  text-align: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #eaedef;
+  color: #1a1a1b;
+  font-size: 16px;
+  cursor: pointer;
+
+  &:hover { background: #d8dde0; }
+}
+
+.reddit-post__title {
+  margin: 16px 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.reddit-post__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  span {
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #eaedef;
+    font-size: 13px;
+    font-weight: 700;
+  }
+}
