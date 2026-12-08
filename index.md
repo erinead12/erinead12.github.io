@@ -22,12 +22,14 @@ Our goal is to discover how a subreddit's popularity depends on different factor
 
 ## Research questions {#research-questions}
 
-1. How does the overall sentiment of the links a subreddit sends and receives relate to its influence in the network (its PageRank)?
-2. Does popularity make a subreddit a target? Do the most influential subreddits (by PageRank) receive a larger share of hostile links than smaller ones?
-3. What are the most common reasons why a subreddit would be more susceptible to toxic rhetoric?
-4. Are some subreddits immune, i.e. repeatedly exposed to hateful language through incoming links but never adopting it? What do they have in common?
-5. Are subreddits friendlier toward communities with similar interests than toward distant ones? If hostility mostly comes from highly different communities, which topic pairs clash the most?
-6. Are there "super-spreader" subreddits whose toxicity is followed by toxicity in the communities they link to?
-7. Does toxic language spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?
+<ol class="questions">
+  <li>How does the overall sentiment of the links a subreddit sends and receives relate to its influence in the network (its PageRank)?</li>
+  <li>Does popularity make a subreddit a target? Do the most influential subreddits (by PageRank) receive a larger share of hostile links than smaller ones?</li>
+  <li>What are the most common reasons why a subreddit would be more susceptible to toxic rhetoric?</li>
+  <li>Are some subreddits immune, i.e. repeatedly exposed to hateful language through incoming links but never adopting it? What do they have in common?</li>
+  <li>Are subreddits friendlier toward communities with similar interests than toward distant ones? If hostility mostly comes from highly different communities, which topic pairs clash the most?</li>
+  <li>Are there "super-spreader" subreddits whose toxicity is followed by toxicity in the communities they link to?</li>
+  <li>Does toxic language spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?</li>
+</ol>
 
 [Read the main story →]({{ "/DataStory/" | relative_url }}#main-story)
