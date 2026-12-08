@@ -4,6 +4,7 @@ feature_text: |
   ## Portrait of a Subreddit on Fire
   How toxicity propagates
 feature_image: "/assets/flames.jpg"
+hide_title: true
 excerpt: "A data story about how toxicity spreads on Reddit"
 ---
 
