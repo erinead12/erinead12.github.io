@@ -33,13 +33,14 @@ styles: true
 
 .typeset .questions {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 1.5rem;
   margin: 2rem 0;
   padding: 0;
   list-style: none;
 
   li {
+    grid-column: span 2; // 3 cards per row
     display: flex;
     align-items: flex-end;
     box-sizing: border-box;
@@ -68,20 +69,19 @@ styles: true
   li:nth-child(3) { background-position: 0 0, 85% 25%; }
   li:nth-child(4) { background-position: 0 0, 25% 75%; }
   li:nth-child(5) { background-position: 0 0, 65% 70%; }
-  li:nth-child(6) { background-position: 0 0, 100% 60%; }
-  li:nth-child(7) { background-position: 0 0, 50% 70%; background-size: 100% 100%, cover; }
 
-  // The last card fills its row
-  li:last-child {
-    grid-column: 1 / -1;
-    min-height: 12rem;
-  }
+  // The last 2 cards are wider, to fill the second row
+  li:nth-child(n + 4) { grid-column: span 3; }
 
   // One card per row on small screens
   @media (max-width: 800px) {
     grid-template-columns: 1fr;
 
-    li { min-height: 14rem; }
+    li,
+    li:nth-child(n + 4) {
+      grid-column: auto;
+      min-height: 14rem;
+    }
   }
 }
 

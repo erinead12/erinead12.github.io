@@ -114,8 +114,6 @@ favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
 navigation_header:
 - title: Home
   url: /
-- title: Data Presentation
-  url: /DataPresentation/
 - title: Data Story
   url: /DataStory/
 - title: Meet the team
