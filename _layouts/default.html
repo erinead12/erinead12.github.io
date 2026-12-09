@@ -10,17 +10,7 @@
       <meta name="robots" content="noindex">
     {% endif %}
 
-    {% if page.collectionpage %}
-      {% seo title=false %}
-
-      {% assign collectiondata = site.collections | where: "label", page.collectionpage | first %}
-      <title>{{ collectiondata.title }} - {{ site.title }}</title>
-      <meta property="og:title" content="{{ collectiondata.title }}">
-      <meta name="description" content="{{ collectiondata.description }}">
-      <meta property="og:description" content="{{ collectiondata.description }}">
-    {% else %}
-      {% seo %}
-    {% endif %}
+    {% seo %}
     {% if site.fonts.preconnect_urls %}
       {% for url in site.fonts.preconnect_urls %}
         <link rel="preconnect" href="{{ url }}" crossorigin />
@@ -30,15 +20,9 @@
     <link rel="manifest" href="{{ "/manifest.json" | relative_url }}">
     <meta name="theme-color" content="{{ site.manifest.theme_color | default: '#242e2b' }}"/>
 
-    {% if site.css_inline == true %}
-      {% include site-styles.html %}
-    {% else %}
-      <link rel="stylesheet" href="{{ "/assets/styles.css" | relative_url }}">
-    {% endif %}
+    <link rel="stylesheet" href="{{ "/assets/styles.css" | relative_url }}">
 
     {% if site.favicons or site.avatarurl %}{% include site-favicons.html %}{% endif %}
-
-    {% if site.google_analytics %}{% include site-analytics.html %}{% endif %}
 
     {% include site-fonts.html %}
 
