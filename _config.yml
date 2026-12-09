@@ -3,20 +3,15 @@
 # 2. Installed Gems
 # 3. Gem settings
 # 4. Jekyll settings
-# 5. Collections
-# 6. Jekyll collections settings
-# 7. Site settings
-# 8. Site favicons & manifest icons
-# 9. Site navigation
+# 5. Default page settings
+# 6. Site settings
+# 7. Site favicons & manifest icons
+# 8. Site navigation
 
 # 1. Files excluded from Jekyll builds
 exclude:
 - README.md
-- CODE_OF_CONDUCT.md
-- CONTRIBUTING.md
-- screenshot.png
 - LICENSE
-- CNAME
 - Gemfile
 - Gemfile.lock
 - alembic-jekyll-theme.gemspec
@@ -25,44 +20,17 @@ exclude:
 # 2. Installed Gems
 plugins:
 - jekyll-sitemap
-- jekyll-mentions
-- jekyll-paginate
 - jekyll-seo-tag
-- jekyll-redirect-from
-- jekyll-feed
-- jekyll-commonmark
-- jekyll-include-cache
-- jemoji
 
 # 3. Gem settings
-paginate: 2 # jekyll-paginate > items per page
-paginate_path: blog/page:num # jekyll-paginate > blog page
-
 author: LesAdarchistes # jekyll-seo-tag > default author
-
-# markdown: CommonMark # Markdown parse settings, CommonMark performs slightly better an others in build time
-# commonmark:
-  # options: ["SMART", "FOOTNOTES"]
-  # extensions: ["strikethrough", "autolink", "table"]
 
 # 4. Jekyll settings
 sass:
   style: compressed # Style compression
-permalink: pretty  # Permalink style (/YYYY/MM/DD/page-name/)
-excerpt_separator: <!-- more --> # Marks end of excerpt in posts
-timezone: Europe/London # Timezone for blog posts and alike
+permalink: pretty  # Page addresses like /TheTeam/ instead of /TheTeam.html
 
-# 5. Collections
-collections:
-  posts:
-    title: Posts # Needed for Siteleaf
-    output: true
-    description: "My thoughts and ideas" # The post list page content
-    feature_text: |
-      Welcome to the blog
-    feature_image: "https://picsum.photos/2560/600?image=866"
-
-# 6. Jekyll collections settings
+# 5. Default page settings
 defaults:
   -
     scope:
@@ -72,34 +40,20 @@ defaults:
   -
     scope:
       path: ""
-      type: "posts"
-    values:
-      layout: post # Set the default layout for posts
-  -
-    scope:
-      path: ""
       type: "pages"
     values:
       layout: page # Set the default layout for pages
 
-# 7. Site settings
+# 6. Site settings
 encoding: utf-8 # Make sure the encoding is right
-lang: fr # Set the site language
+lang: en # Set the site language
 title: "Portrait of a Subreddit on Fire" # Site name or title, also used in jekyll-seo-tag
 logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
 description: "This website shows the datastory of portrait of a Subreddit on Fire" # Site description and default description, also used in jekyll-seo-tag
 url: "https://erinead12.github.io" # Site url, also used in jekyll-seo-tag
 baseurl: ""
-repo: "https://github.com/epfl-ada/ada2026-ada-2026-project-group-20"
-# disqus: "alembic-1" # Blog post comments, uncomment the option and set the site ID from your Disqus account
-# date_format: "%-d %B %Y" # Blog post date formatting using placeholder formatting
-# google_analytics: ""
-# google_analytics_anonymize_ip: ""
-# service_worker: false # Will turn off the service worker if set to false
-# short_name: "Al" # The web application short name, defaults to the site title
-css_inline: false # Will insert all styles into a single <style> block in the <head> element and remove the style <link> reference
 
-# 8. Site favicons & manifest icons
+# 7. Site favicons & manifest icons
 favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
   16: '/assets/logos/logo@16px.png'
   32: '/assets/logos/logo@32px.png'
@@ -110,7 +64,7 @@ favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
   512: '/assets/logos/logo@512px.png'
   1024: '/assets/logos/logo@1024px.png'
 
-# 9. Site navigation
+# 8. Site navigation
 navigation_header:
 - title: Home
   url: /
@@ -125,10 +79,6 @@ navigation_footer:
 - title: Created by LesAdarchistes
   url: https://github.com/epfl-ada/ada2026-ada-2026-project-group-20
 
-social_links:
-  GitHub: https://github.com/epfl-ada/ada2026-ada-2026-project-group-20
-  link: https://epfl-ada.github.io/teaching/fall2026/cs401/
-  
 
 # Load custom fonts from fonts.google.com etc
 #

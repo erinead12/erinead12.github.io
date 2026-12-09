@@ -9,15 +9,12 @@ const cacheName = `static::${version}`;
 
 const buildContentBlob = () => {
   return [
-    {%- for post in site.posts limit: 10 -%}
-      "{{ post.url | relative_url }}",
-    {%- endfor -%}
     {%- for page in site.pages -%}
       {%- unless page.url contains 'sw.js' or page.url contains '404.html' -%}
         "{{ page.url | relative_url }}",
       {%- endunless -%}
     {%- endfor -%}
-      "{{ site.logo | relative_url }}", "{{ site.baseurl }}/assets/default-offline-image.png", "{{ site.baseurl }}/assets/scripts/fetch.js"
+      "{{ site.logo | relative_url }}", "{{ site.baseurl }}/assets/default-offline-image.png"
   ]
 }
 
