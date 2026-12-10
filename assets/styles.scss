@@ -93,45 +93,35 @@ styles: true
   font-size: 1rem;
 }
 
-// Summary in a centered orange box
+// Summary: all items on one line, separated by dots
 .typeset .summary {
-  box-sizing: border-box;
-  max-width: 32rem;
-  margin: 0 auto 2rem;
-  padding: 1rem 2rem 1.5rem;
-  border-radius: 16px;
-  background: $accentColour;
+  margin-bottom: 2rem;
   text-align: center;
 
-  h2,
-  li,
-  a {
-    color: $white;
-  }
-
   ol {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     margin: 0;
     padding: 0;
   }
 
-  // Keep each number next to its link
   li {
     margin: 0;
-    font-weight: 700;
   }
 
+  // Keep each number next to its link
   li::before {
     position: static;
     width: auto;
-    margin: 0 .5rem 0 0;
+    margin: 0 .4rem 0 0;
   }
 
-  a {
-    background-image: none;
-    text-decoration: underline;
-    text-shadow: none;
-
-    &:hover { color: #000; }
+  // A dot between two items
+  li:not(:last-child)::after {
+    content: "•";
+    margin: 0 1rem;
+    color: $captionColour;
   }
 }
 
