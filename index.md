@@ -39,4 +39,6 @@ Our goal is to discover how a subreddit's popularity depends on different factor
 
 Let's start by exploring our data and becoming familiar with them. We began our analysis by examining the entire subreddit network. Since we wanted to analyze the negativity of the graph, we identified a subnetwork representing a substantial portion of the negativity. For the sake of brevity, we will analyze the entire network and the subnetwork together.
 
+Therefore, to focus on negative links, we tried to identify a subnetwork. Since we wanted to find wars between subreddits, we first identified the largest strongly connected component of the negative subnetwork (the network containing only negative links). From that, we only kept nodes with more than five negative incoming AND outgoing edges. Why more than five? Honestly, it was difficult to decide how to keep only the "active" subreddits, but this subnetwork contains 50% of the total negative links. Considering edges with one end in the subnetwork, it goes up to almost 90%. We liked those statistics and kept the subnetwork.
+
 [Read the main story →]({{ "/DataStory/" | relative_url }}#main-story)
