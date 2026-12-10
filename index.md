@@ -37,4 +37,6 @@ Our goal is to discover how a subreddit's popularity depends on different factor
 
 ## Data presentation {#data-presentation}
 
+Let's start by exploring our data and becoming familiar with them. We began our analysis by examining the entire subreddit network. Since we wanted to analyze the negativity of the graph, we identified a subnetwork representing a substantial portion of the negativity. For the sake of brevity, we will analyze the entire network and the subnetwork together.
+
 [Read the main story →]({{ "/DataStory/" | relative_url }}#main-story)
