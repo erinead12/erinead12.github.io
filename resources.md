@@ -15,6 +15,8 @@ permalink: /resources/
 @media (max-width: 700px) { .resource { flex-basis: 100%; } }
 </style>
 
+Find out which data and code we used and how we accessed it, including our main dataset:
+
 <div class="resources">
 
 <a class="resource" href="https://github.com/epfl-ada/ada2026-ada-2026-project-group-20">
