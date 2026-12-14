@@ -67,5 +67,3 @@ Ton texte ici.
   </div>
 </div>
 <script src="{{ '/assets/wrapped.js' | relative_url }}" defer></script>
-
-These awards only cover the feuds involving the most ideological communities of our subnetwork (151 subreddits), with at least 10 negative links between the two sides. "Meta" subreddits whose purpose is to comment on the rest of Reddit (such as r/subredditdrama, r/bestof or r/askreddit) are left out.
