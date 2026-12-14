@@ -191,3 +191,63 @@ styles: true
     font-weight: 700;
   }
 }
+
+// Reddit Wrapped cards (Data Story)
+.wrapped {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin: 2rem 0 1.5rem;
+}
+
+.wrapped__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 230px;
+  padding: 1.4rem 1.5rem;
+  border-radius: 18px;
+  color: #fff;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+  transition: transform .2s;
+
+  &:hover { transform: translateY(-4px) rotate(-.5deg); }
+}
+
+.wrapped__card--c1 { background: linear-gradient(135deg, #ff4500, #c2185b); }
+.wrapped__card--c2 { background: linear-gradient(135deg, #7b1fa2, #e53935); }
+.wrapped__card--c3 { background: linear-gradient(135deg, #f9a825, #ff4500); }
+.wrapped__card--c4 { background: linear-gradient(135deg, #b71c1c, #4a148c); }
+.wrapped__card--c5 { background: linear-gradient(135deg, #1e88e5, #8e24aa); }
+.wrapped__card--c6 { background: linear-gradient(135deg, #212121, #ff4500); }
+
+.wrapped__emoji { font-size: 1.8rem; line-height: 1; }
+
+.wrapped__title {
+  margin-top: .6rem;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  opacity: .9;
+}
+
+.wrapped__value {
+  font-size: 3.6rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-top: .8rem;
+}
+
+.wrapped__unit { font-size: .9rem; opacity: .9; }
+
+.wrapped__name {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) { .wrapped { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { .wrapped { grid-template-columns: minmax(0, 1fr); } }
