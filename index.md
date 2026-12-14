@@ -42,9 +42,9 @@ Our goal is to discover how a subreddit's popularity depends on different factor
   <p class="guide__bubble">Let's explore our data!</p>
 </div>
 
-Let's start by exploring our data and becoming familiar with them. We began our analysis by examining the entire subreddit network. Since we wanted to analyze the negativity of the graph, we identified a subnetwork representing a substantial portion of the negativity. For the sake of brevity, we will analyze the entire network and the subnetwork together.
+Let’s start by exploring our data and becoming familiar with them. Our data come from the Reddit Hyperlink Network. Each link is a post in one subreddit that mentions another subreddit, called positive or negative according to its sentiment. There are 67,180 subreddits in the whole network, and only a small part of the links are negative.
 
-Therefore, to focus on negative links, we tried to identify a subnetwork. Since we wanted to find wars between subreddits, we first identified the largest strongly connected component of the negative subnetwork (the network containing only negative links). From that, we only kept nodes with more than five negative incoming AND outgoing edges. Why more than five? Honestly, it was difficult to decide how to keep only the "active" subreddits, but this subnetwork contains 50% of the total negative links. Considering edges with one end in the subnetwork, it goes up to almost 90%. We liked those statistics and kept the subnetwork. The selected subnetwork contains 704 subreddits, only about 1% of the 67,180 subreddits in the whole network.
+Since we wanted to analyze the negativity of the graph, we identified a subnetwork representing a substantial portion of the negativity. We first kept only the negative links and took the largest group of subreddits that can all reach each other through them. From that, we only kept nodes with more than five negative incoming AND outgoing edges. Why more than five? Honestly, it was difficult to decide how to keep only the “active” subreddits, but we liked the resulting statistics and kept the subnetwork. This leaves 707 subreddits, about 1% of the whole network, but they exchange 50% of all negative links among themselves. Counting the links with at least one end in the subnetwork, this rises to almost 90%.
 
 ICI GRAPHIQUE
 
