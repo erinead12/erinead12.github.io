@@ -203,9 +203,8 @@ $reddit-dark: #1a1a1b;
   max-width: 340px;
   height: 440px;
   margin: 0 auto;
-  touch-action: pan-y;        // vertical scroll stays possible, horizontal drag = swipe
-  user-select: none;
-  outline: none;
+  touch-action: pan-y;   // on a phone, scrolling the page still works
+  user-select: none;     // no text selection while dragging
 }
 
 .wrapped__card {
@@ -217,13 +216,10 @@ $reddit-dark: #1a1a1b;
   border-radius: 14px;
   background: $reddit-dark;
   color: #fff;
-  font-family: "Circular", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
   cursor: grab;
-  transition: transform .35s ease, opacity .35s ease;
-  will-change: transform;
-
-  &:active { cursor: grabbing; }
+  transition: transform .35s, opacity .35s;
 }
 
 .wrapped__card--orange { background: $reddit-orange; color: #fff; }
@@ -286,8 +282,5 @@ $reddit-dark: #1a1a1b;
   &:hover { background: $reddit-orange; color: #fff; }
 }
 
-.wrapped__counter { min-width: 3.5rem; text-align: center; font-weight: 700; }
+.wrapped__counter { font-weight: 700; }
 
-@media (prefers-reduced-motion: reduce) {
-  .wrapped__card { transition: none; }
-}

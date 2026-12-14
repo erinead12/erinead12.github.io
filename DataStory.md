@@ -16,7 +16,7 @@ Ton texte ici.
 ## Reddit Wrapped {#reddit-wrapped}
 
 <div class="wrapped-deck">
-  <div class="wrapped" tabindex="0" aria-label="Reddit Wrapped cards: swipe or use the arrow keys">
+  <div class="wrapped">
     <div class="wrapped__card">
       <span class="wrapped__brand">Reddit Wrapped</span>
       <span class="wrapped__title">Biggest hater</span>
@@ -61,9 +61,9 @@ Ton texte ici.
     </div>
   </div>
   <div class="wrapped__controls">
-    <button type="button" class="wrapped__btn" data-dir="-1" aria-label="Previous card">&#8592;</button>
+    <button class="wrapped__btn wrapped__prev">&#8592;</button>
     <span class="wrapped__counter">1 / 6</span>
-    <button type="button" class="wrapped__btn" data-dir="1" aria-label="Next card">&#8594;</button>
+    <button class="wrapped__btn wrapped__next">&#8594;</button>
   </div>
 </div>
 <script src="{{ '/assets/wrapped.js' | relative_url }}" defer></script>
