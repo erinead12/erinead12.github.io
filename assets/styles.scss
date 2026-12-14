@@ -195,29 +195,34 @@ styles: true
 // Chat bubble (quote in the introduction)
 .chat {
   display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 1.2rem;
+  align-items: stretch;
+  gap: 1.4rem;
+  max-width: 860px;
   margin: 1.5rem auto 2rem;
-  max-width: 720px;
+  padding-left: 8rem;          // shifts the conversation a bit to the right
+  box-sizing: border-box;
 }
 
 .typeset .chat__bubble {
   flex: 1;
+  display: flex;
+  align-items: center;
   margin: 0;
-  padding: 1.2rem 1.6rem;
-  border-radius: 16px;
+  padding: 1.4rem 2rem;
+  border-radius: 14px;
   background: #ff4500;
   color: #fff;
-  font-size: 1.4rem;
-  line-height: 1.5;
+  font-family: "Century Gothic", "Futura", "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.35rem;
+  line-height: 1.6;
+  text-align: left;
 
   a {
     color: #fff;
     background-image: none;
     text-shadow: none;
     text-decoration: underline;
-    text-underline-offset: 3px;
+    text-underline-offset: 4px;
   }
   a:hover { opacity: .85; }
 }
@@ -227,27 +232,29 @@ styles: true
   flex-direction: column;
   align-items: center;
   flex: 0 0 auto;
+  font-family: "Century Gothic", "Futura", "Trebuchet MS", Arial, sans-serif;
 }
 
 .chat__avatar {
-  width: 64px;
-  height: 64px;
+  width: 76px;
+  height: 76px;
+  box-sizing: border-box;
   border: 2px solid #ff4500;
-  border-radius: 4px;
-  background: #fff3ed;
+  border-radius: 2px;
+  background: #ffe3d6;
   color: #ff4500;
   display: flex;
   align-items: center;
   justify-content: center;
 
-  svg { width: 36px; height: 36px; }
+  svg { width: 42px; height: 42px; }
 }
 
 .chat__name {
-  margin-top: .4rem;
+  margin-top: .5rem;
   font-weight: 700;
-  font-size: .8rem;
-  letter-spacing: .05em;
+  font-size: .95rem;
+  letter-spacing: .02em;
   text-transform: uppercase;
   color: #ff4500;
 }
@@ -257,6 +264,7 @@ styles: true
   opacity: .7;
 }
 
-@media (max-width: 600px) {
-  .typeset .chat__bubble { font-size: 1.1rem; }
+@media (max-width: 700px) {
+  .chat { padding-left: 0; gap: .8rem; }
+  .typeset .chat__bubble { font-size: 1.1rem; padding: 1rem 1.2rem; }
 }
