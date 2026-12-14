@@ -18,6 +18,13 @@ feature_image: "/assets/flames.jpg"
 
 Ton texte ici.
 
+## What's the price of hate? {#price-of-hate}
+
+<div class="guide">
+  <img src="{{ '/assets/stickman-happy.png' | relative_url }}" alt="Stick figure">
+  <p class="guide__bubble">Let's do PageRank!</p>
+</div>
+
 ## Reddit Wrapped {#reddit-wrapped}
 
 <div class="wrapped-deck">
