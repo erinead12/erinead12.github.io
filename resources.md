@@ -6,8 +6,8 @@ permalink: /resources/
 
 <style>
 .resources { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 2rem 0; }
-.resource { flex: 0 1 280px; box-sizing: border-box; padding: 2rem 1rem; text-align: center; border: 1px solid #e3e3e3; border-radius: 8px; color: inherit; text-decoration: none; background-image: none; transition: box-shadow .2s, transform .2s; }
-.resource:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
+.resource { flex: 0 1 280px; padding: 2rem 1rem; text-align: center; border: 1px solid #e3e3e3; border-radius: 8px; color: inherit; background-image: none; }
+.resource:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); }
 .resource .icon { width: 72px; height: 72px; border-radius: 50%; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; }
 .resource .icon svg { width: 32px; height: 32px; }
 .resource .name { display: block; font-size: 1.4rem; margin-bottom: 0.4rem; }

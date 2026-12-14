@@ -50,10 +50,8 @@ styles: true
     border-radius: 16px;
     // Dark veil on top of the image, so the text stays readable
     background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, .65)), url("{{ '/assets/flames.jpg' | relative_url }}");
-    background-color: #000;
     background-size: 100% 100%, 300% auto;
     color: $white;
-    font-family: "Merriweather", serif;
     font-size: 1.2rem;
     font-weight: 700;
     line-height: 1.5;
@@ -222,12 +220,11 @@ $reddit-dark: #1a1a1b;
   transition: transform .35s, opacity .35s;
 }
 
-.wrapped__card--orange { background: $reddit-orange; color: #fff; }
+.wrapped__card--orange { background: $reddit-orange; }
 
 .wrapped__brand {
   font-size: .75rem;
   font-weight: 700;
-  letter-spacing: .02em;
   color: $reddit-orange;
 }
 .wrapped__card--orange .wrapped__brand { color: #fff; }
@@ -244,7 +241,6 @@ $reddit-dark: #1a1a1b;
   font-size: 5rem;
   font-weight: 900;
   line-height: 1;
-  letter-spacing: -.03em;
   color: $reddit-orange;
 }
 .wrapped__card--orange .wrapped__value { color: #fff; }
@@ -264,7 +260,6 @@ $reddit-dark: #1a1a1b;
   justify-content: center;
   gap: 1.2rem;
   margin-top: 2.8rem;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 .wrapped__btn {
@@ -279,11 +274,10 @@ $reddit-dark: #1a1a1b;
   line-height: 40px;
   cursor: pointer;
 
-  &:hover { background: $reddit-orange; color: #fff; }
+  &:hover { background: $reddit-orange; }
 }
 
 .wrapped__counter { font-weight: 700; }
-
 
 // Stick figure with a speech bubble
 .guide {
