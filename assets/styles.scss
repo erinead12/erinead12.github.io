@@ -285,14 +285,14 @@ $reddit-dark: #1a1a1b;
 .wrapped__counter { font-weight: 700; }
 
 
-// Stick figure with a speech bubble (Data presentation)
+// Stick figure with a speech bubble
 .guide {
   display: flex;
   align-items: flex-start;
   gap: 1.5rem;
   margin: 1rem 0 2rem;
 
-  img { width: 110px; height: auto; }
+  img { width: 110px; }
 }
 
 .typeset .guide__bubble {
@@ -301,7 +301,6 @@ $reddit-dark: #1a1a1b;
   padding: .8rem 1.4rem;
   border: 3px solid #111;
   border-radius: 24px;
-  background: #fff;
   font-family: "Comic Sans MS", "Chalkboard SE", cursive;
   font-size: 1.3rem;
 }

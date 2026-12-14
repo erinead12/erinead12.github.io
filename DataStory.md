@@ -9,7 +9,12 @@ feature_image: "/assets/flames.jpg"
 
 [← Back to the summary]({{ "/" | relative_url }}#summary)
 
-## Main story {#main-story}
+## The ones attacking are not the ones attacked {#main-story}
+
+<div class="guide">
+  <img src="{{ '/assets/stickman-thinking.png' | relative_url }}" alt="Stick figure">
+  <p class="guide__bubble">Who are the ones frequently attacked?</p>
+</div>
 
 Ton texte ici.
 
