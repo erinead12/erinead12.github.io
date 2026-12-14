@@ -21,20 +21,7 @@ excerpt: "A data story about how toxicity spreads on Reddit"
 
 ## Introduction {#introduction}
 
-Ever since the internet was created, social media has been an important platform for interaction: a place where anyone can share ideas without leaving their seat and without revealing their identity. This has given rise to trends and posts that are far more popular than others, especially on Reddit.
-
-Its COO, Jen Wong, even described the platform as:
-
-<div class="chat">
-  <p class="chat__bubble"><a href="https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans">“The taste layer of the internet”</a></p>
-  <div class="chat__speaker">
-    <div class="chat__avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg></div>
-    <span class="chat__name">Jen Wong</span>
-    <span class="chat__role">Reddit COO</span>
-  </div>
-</div>
-
-Yet this popularity does not escape excesses of negativity and hateful speech.
+Ever since the internet was created, social media has been an important platform for interaction: a place where anyone can share ideas without leaving their seat and without revealing their identity. This has given rise to trends and posts that are far more popular than others, especially on Reddit. Its COO, Jen Wong, even described the platform as ["the taste layer of the internet"](https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans). Yet this popularity does not escape excesses of negativity and hateful speech.
 
 Our goal is to discover how a subreddit's popularity depends on different factors, such as the number of inbound and outbound links or the impact of negative comments. On this last point, we treat links between communities as vectors of disease transmission, to model how hateful or highly polarized language spreads across the platform.
 
