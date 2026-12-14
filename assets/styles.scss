@@ -192,62 +192,102 @@ styles: true
   }
 }
 
-// Reddit Wrapped cards (Data Story)
+// Reddit Wrapped: a swipeable deck of cards in Reddit colours
+$reddit-orange: #ff4500;
+$reddit-dark: #1a1a1b;
+
+.wrapped-deck { margin: 2.5rem 0 1.5rem; }
+
 .wrapped {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
-  margin: 2rem 0 1.5rem;
+  position: relative;
+  max-width: 340px;
+  height: 440px;
+  margin: 0 auto;
+  touch-action: pan-y;        // vertical scroll stays possible, horizontal drag = swipe
+  user-select: none;
+  outline: none;
 }
 
 .wrapped__card {
+  position: absolute;
+  inset: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  min-height: 230px;
-  padding: 1.4rem 1.5rem;
-  border-radius: 18px;
+  padding: 1.8rem 1.6rem;
+  border-radius: 14px;
+  background: $reddit-dark;
   color: #fff;
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
-  transition: transform .2s;
+  font-family: "Circular", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+  cursor: grab;
+  transition: transform .35s ease, opacity .35s ease;
+  will-change: transform;
 
-  &:hover { transform: translateY(-4px) rotate(-.5deg); }
+  &:active { cursor: grabbing; }
 }
 
-.wrapped__card--c1 { background: linear-gradient(135deg, #ff4500, #c2185b); }
-.wrapped__card--c2 { background: linear-gradient(135deg, #7b1fa2, #e53935); }
-.wrapped__card--c3 { background: linear-gradient(135deg, #f9a825, #ff4500); }
-.wrapped__card--c4 { background: linear-gradient(135deg, #b71c1c, #4a148c); }
-.wrapped__card--c5 { background: linear-gradient(135deg, #1e88e5, #8e24aa); }
-.wrapped__card--c6 { background: linear-gradient(135deg, #212121, #ff4500); }
+.wrapped__card--orange { background: $reddit-orange; color: #fff; }
 
-.wrapped__emoji { font-size: 1.8rem; line-height: 1; }
+.wrapped__brand {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: $reddit-orange;
+}
+.wrapped__card--orange .wrapped__brand { color: #fff; }
 
 .wrapped__title {
-  margin-top: .6rem;
-  font-size: .8rem;
+  margin-top: 2.2rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  opacity: .9;
+  line-height: 1.2;
 }
 
 .wrapped__value {
-  font-size: 3.6rem;
+  margin-top: auto;
+  font-size: 5rem;
   font-weight: 900;
   line-height: 1;
-  margin-top: .8rem;
+  letter-spacing: -.03em;
+  color: $reddit-orange;
 }
+.wrapped__card--orange .wrapped__value { color: #fff; }
 
-.wrapped__unit { font-size: .9rem; opacity: .9; }
+.wrapped__unit { margin-top: .3rem; font-size: .95rem; opacity: .8; }
 
 .wrapped__name {
-  margin-top: 1rem;
-  font-size: 1.05rem;
+  margin-top: 1.4rem;
+  font-size: 1.1rem;
   font-weight: 700;
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 900px) { .wrapped { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 550px) { .wrapped { grid-template-columns: minmax(0, 1fr); } }
+.wrapped__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 2.8rem;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.wrapped__btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: $reddit-dark;
+  color: #fff;
+  font-size: 1.1rem;
+  line-height: 40px;
+  cursor: pointer;
+
+  &:hover { background: $reddit-orange; color: #fff; }
+}
+
+.wrapped__counter { min-width: 3.5rem; text-align: center; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wrapped__card { transition: none; }
+}
