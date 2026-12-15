@@ -7,7 +7,7 @@ feature_text: |
 feature_image: "/assets/flames.jpg"
 ---
 
-[← Back to the summary]({{ "/" | relative_url }}#summary)
+[← Back to the initial description]({{ "/" | relative_url }}#summary)
 
 ## The ones attacking are not the ones attacked {#main-story}
 
