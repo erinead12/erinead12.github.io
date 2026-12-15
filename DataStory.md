@@ -31,6 +31,11 @@ Ton texte ici.
 
 ## Being nice with the neighbour {#neighbour}
 
+<div class="guide">
+  <img src="{{ '/assets/stickman-friends.png' | relative_url }}" alt="Stick figure">
+  <p class="guide__bubble">I hate everyone but my neighbour!</p>
+</div>
+
 *Work Valuthy ? + graphique*
 
 ## Reddit Wrapped {#reddit-wrapped}
@@ -90,9 +95,18 @@ Ton texte ici.
 
 ## Clustering {#clustering}
 
+<div class="guide">
+  <img src="{{ '/assets/stickman-wondering.png' | relative_url }}" alt="Stick figure">
+  <p class="guide__bubble">What are the different groups?</p>
+</div>
+
 *Link with who attacked and common users, the way people talk (Nahuel), emotion (Sofia) + graph*
 
 ## Hate like a virus {#hate-like-a-virus}
+
+<div class="guide">
+  <img src="{{ '/assets/virus.png' | relative_url }}" alt="Virus">
+</div>
 
 *SIR (Julien)*
 
