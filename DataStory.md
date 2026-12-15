@@ -18,12 +18,20 @@ feature_image: "/assets/flames.jpg"
 
 Ton texte ici.
 
+*20 subs produisent 52 % des liens négatifs (Valuthy). shitstatistssay attaque 18 subs sans être attaqué, et news est attaqué par 20 subs sans en attaquer aucun (Sofia). Graphique = ?*
+
 ## What's the price of hate? {#price-of-hate}
 
 <div class="guide">
   <img src="{{ '/assets/stickman-happy.png' | relative_url }}" alt="Stick figure">
   <p class="guide__bubble">Let's do PageRank!</p>
 </div>
+
+*PageRank (Sofia + Nahuel) + graphique*
+
+## Being nice with the neighbour {#neighbour}
+
+*Work Valuthy ? + graphique*
 
 ## Reddit Wrapped {#reddit-wrapped}
 
@@ -79,3 +87,13 @@ Ton texte ici.
   </div>
 </div>
 <script src="{{ '/assets/wrapped.js' | relative_url }}" defer></script>
+
+## Clustering {#clustering}
+
+*Link with who attacked and common users, the way people talk (Nahuel), emotion (Sofia) + graph*
+
+## Hate like a virus {#hate-like-a-virus}
+
+*SIR (Julien)*
+
+## Conclusion {#conclusion}
