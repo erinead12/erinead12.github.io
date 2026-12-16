@@ -29,9 +29,8 @@ Our goal is to discover how a subreddit's popularity depends on different factor
 
 <ol class="questions">
   <li>How does a subreddit’s overall sentiment of the links it sends and receives relate to the influence in the network (its PageRank)?</li>
-  <li>Are some subreddits immune, i.e. repeatedly exposed to hateful language through incoming links but never adopting it? What do they have in common / what are their characteristics?</li>
-  <li>Are subreddits friendlier toward communities with similar interests than toward distant ones? If hostility mostly comes from “highly different” communities, which topic pairs clash the most?</li>
-  <li>Are there “super-spreader” subreddits whose toxicity is followed by toxicity in the communities they link to?</li>
+  <li>Are subreddits friendlier toward communities that look like them than toward distant ones?</li>
+  <li>Can we group subreddits by the way they write (vocabulary and emotions), and are these groups linked to their hostility?</li>
   <li>Does toxic language spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?</li>
 </ol>
 
