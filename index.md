@@ -26,9 +26,11 @@ excerpt: "A data story about whether toxicity spreads on Reddit"
   <p class="guide__bubble">Hi, I'm Britney!</p>
 </div>
 
-Ever since the internet was created, social media has been an important platform for interaction: a place where anyone can share ideas without leaving their seat and without revealing their identity. This has given rise to trends and posts that are far more popular than others, especially on Reddit. Its COO, Jen Wong, even described the platform as ["the taste layer of the internet"](https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans). Yet this popularity does not escape excesses of negativity and hateful speech.
+This is Britney. Britney always thought the internet was just a place for aesthetic coffee photos, curated brunch updates, and arguing with relatives in Facebook comments. That changed on a snowy Tuesday night of January 2014, when a hyper-specific question about word frequency and rank in Romeo and Juliet led her past the usual lifestyle blogs and straight into a sprawling, chaotic forum with a little orange alien mascot.
 
-Our goal is to discover how a subreddit's popularity depends on different factors, such as the number of inbound and outbound links or the impact of negative comments. On this last point, we treat links between communities as vectors of disease transmission, to model how hateful or highly polarized language spreads across the platform.
+At first, she was baffled by the wall of plain text, the bizarre inside jokes, and the ruthless efficiency of the upvote button. Yet within an hour, she had fallen down a rabbit hole of hyper-niche communities: from earnest advice on indoor ferns to heated debates over obscure 90s cartoons. For the first time online, nobody cared about her lighting, her filter, or her follower count; they only cared about what she had to say, and Britney realized she had just stumbled into the loud, unfiltered basement of the internet.
+
+She decided to go further and to explore how a subreddit’s popularity depended on different factors, such as the number of inbound and outbound links or the impact of negative comments. On this last point, she treated links between communities as vectors of disease transmission, to model how hateful or highly polarized language spreads across the platform.
 
 ## Research questions {#research-questions}
 
