@@ -12,7 +12,6 @@ permalink: /TheTeam/
 .member { flex: 0 1 33.333%; box-sizing: border-box; padding: 2rem 1rem; text-align: center; border: 1px solid #e3e3e3; margin: -1px 0 0 -1px; }
 .avatar { width: 96px; height: 96px; border-radius: 50%; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; overflow: hidden; }
 .avatar img { width: 100%; height: 100%; object-fit: cover; }
-.avatar svg { width: 26px; height: 26px; }
 .member .name { display: block; font-size: 1.4rem; margin-bottom: 0.6rem; }
 @media (max-width: 700px) { .member { flex-basis: 100%; } }
 </style>

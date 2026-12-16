@@ -193,7 +193,7 @@ $bodyColour: #eef1f3;
   }
 }
 
-// Reddit Wrapped: a swipeable deck of cards in Reddit colours
+// Reddit Wrapped: a deck of cards in Reddit colours
 $reddit-orange: #ff4500;
 $reddit-dark: #1a1a1b;
 
@@ -204,13 +204,15 @@ $reddit-dark: #1a1a1b;
   max-width: 340px;
   height: 440px;
   margin: 0 auto;
-  touch-action: pan-y;   // on a phone, scrolling the page still works
-  user-select: none;     // no text selection while dragging
 }
 
 .wrapped__card {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   padding: 1.8rem 1.6rem;
@@ -219,7 +221,6 @@ $reddit-dark: #1a1a1b;
   color: #fff;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
-  cursor: grab;
   transition: transform .35s, opacity .35s;
 }
 
@@ -254,7 +255,6 @@ $reddit-dark: #1a1a1b;
   margin-top: 1.4rem;
   font-size: 1.1rem;
   font-weight: 700;
-  overflow-wrap: anywhere;
 }
 
 .wrapped__controls {
