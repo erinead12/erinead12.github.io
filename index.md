@@ -38,7 +38,7 @@ She decided to go further and to explore how a subreddit’s popularity depended
   <li>How does a subreddit’s overall sentiment of the links it sends and receives relate to the influence in the network (its PageRank)?</li>
   <li>Are subreddits friendlier toward communities that look like them than toward distant ones?</li>
   <li>Can we group subreddits by the way they write (vocabulary and emotions), and are these groups linked to their hostility?</li>
-  <li>Does toxic language spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?</li>
+  <li>Does toxic behaviour spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?</li>
 </ol>
 
 ## Data presentation {#data-presentation}
