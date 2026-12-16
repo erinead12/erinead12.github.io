@@ -33,6 +33,8 @@ Ton texte ici.
 
 *20 subs produisent 52 % des liens négatifs (Valuthy). shitstatistssay attaque 18 subs sans être attaqué, et news est attaqué par 20 subs sans en attaquer aucun (Sofia). Graphique = ?*
 
+As she clicked from one niche board to the next, she noticed the tribal nature of the platform. Communities seemed protective of their own kind while treating outsiders with suspicion. It made her question the boundaries of digital empathy: are subreddits friendlier toward communities that look and act like them than toward distant, unfamiliar ones?
+
 ## Being nice with the neighbour {#neighbour}
 
 <div class="guide">
@@ -96,6 +98,8 @@ Ton texte ici.
   </div>
 </div>
 <script src="{{ '/assets/wrapped.js' | relative_url }}" defer></script>
+
+Digging deeper, Britney realized she could close her eyes and still guess which forum a post came from just by its rhythm, slang, and emotional temperature. Every board had a distinct linguistic fingerprint. She began to wonder if she could map the entire platform by its voice: could subreddits be grouped purely by the way they write—their vocabulary and underlying emotions—and would those linguistic clusters reveal a clear link to their levels of hostility?
 
 ## Clustering {#clustering}
 
