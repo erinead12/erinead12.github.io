@@ -23,7 +23,7 @@ Ton texte ici.
 ## What's the price of hate? {#price-of-hate}
 
 <div class="guide">
-  <img src="{{ '/assets/stickman-happy.png' | relative_url }}" alt="Stick figure">
+  <img src="{{ '/assets/stickman-britney-happy.png' | relative_url }}" alt="Stick figure">
   <p class="guide__bubble">Let's do PageRank!</p>
 </div>
 
