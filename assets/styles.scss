@@ -3,6 +3,13 @@ title: false
 styles: true
 ---
 
+// Dark theme
+$backgroundColour: #0e1113;
+$featureBackgroundColour: #0e1113;
+$codeBackgroundColour: #1a1d1f;
+$headingColour: #eef1f3;
+$bodyColour: #eef1f3;
+
 @import "alembic";
 
 // Title in white
@@ -72,6 +79,11 @@ styles: true
 
     li { min-height: 14rem; }
   }
+}
+
+// Footer a bit lighter than the dark background
+.footer {
+  background: #1a1d1f;
 }
 
 // Image credit at the very bottom of every page
@@ -253,13 +265,13 @@ $reddit-dark: #1a1a1b;
   margin-top: 2.8rem;
 }
 
-.wrapped__btn {
+.typeset .wrapped__btn {
   width: 40px;
   height: 40px;
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: $reddit-dark;
+  background: #343536;
   color: #fff;
   font-size: 1.1rem;
   line-height: 40px;
@@ -277,14 +289,14 @@ $reddit-dark: #1a1a1b;
   gap: 1.5rem;
   margin: 1rem 0 2rem;
 
-  img { height: 240px; }
+  img { height: 240px; filter: invert(1); }
 }
 
 .typeset .guide__bubble {
   position: relative;
   margin: 1.5rem 0 0;
   padding: .8rem 1.4rem;
-  border: 3px solid #111;
+  border: 3px solid #eef1f3;
   border-radius: 24px;
   font-family: "Comic Sans MS", "Chalkboard SE", cursive;
   font-size: 1.3rem;
@@ -298,5 +310,5 @@ $reddit-dark: #1a1a1b;
   top: 18px;
   border-width: 8px 16px 8px 0;
   border-style: solid;
-  border-color: transparent #111 transparent transparent;
+  border-color: transparent #eef1f3 transparent transparent;
 }
