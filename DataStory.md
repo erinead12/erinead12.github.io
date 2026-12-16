@@ -32,7 +32,7 @@ Ton texte ici.
 ## Being nice with the neighbour {#neighbour}
 
 <div class="guide">
-  <img src="{{ '/assets/stickman-friends.png' | relative_url }}" alt="Stick figure">
+  <img src="{{ '/assets/stickman-britney-friends.png' | relative_url }}" alt="Stick figure">
   <p class="guide__bubble">I hate everyone but my neighbour!</p>
 </div>
 
@@ -96,7 +96,7 @@ Ton texte ici.
 ## Clustering {#clustering}
 
 <div class="guide">
-  <img src="{{ '/assets/stickman-wondering.png' | relative_url }}" alt="Stick figure">
+  <img src="{{ '/assets/stickman-britney-groups.png' | relative_url }}" alt="Stick figure">
   <p class="guide__bubble">What are the different groups?</p>
 </div>
 
