@@ -1,11 +1,11 @@
 ---
-title: "Portrait of a Subreddit on Fire: How Toxicity Propagates"
+title: "Portrait of a Subreddit on Fire: Does Toxicity Propagate?"
 feature_text: |
   ## Portrait of a Subreddit on Fire
-  How toxicity propagates
+  Does toxicity propagate?
 feature_image: "/assets/flames.jpg"
 hide_title: true
-excerpt: "A data story about how toxicity spreads on Reddit"
+excerpt: "A data story about whether toxicity spreads on Reddit"
 ---
 
 <div class="summary" markdown="1">
