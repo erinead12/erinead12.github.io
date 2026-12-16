@@ -106,6 +106,8 @@ Ton texte ici.
 
 *Link with who attacked and common users, the way people talk (Nahuel), emotion (Sofia) + graph*
 
+Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
+
 ## Hate like a virus {#hate-like-a-virus}
 
 <div class="guide">
