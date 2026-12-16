@@ -15,7 +15,7 @@ excerpt: "A data story about whether toxicity spreads on Reddit"
 1. [Introduction](#introduction)
 2. [Research questions](#research-questions)
 3. [Data presentation](#data-presentation)
-4. [Main story]({{ "/DataStory/" | relative_url }}#main-story)
+4. [Main story]({{ "/DataStory/" | relative_url }})
 
 </div>
 
@@ -56,4 +56,4 @@ Since we wanted to analyze the negativity of the graph, we identified a subnetwo
 
 {% include graphs/graph_subnetwork.html %}
 
-[Read the main story →]({{ "/DataStory/" | relative_url }}#main-story)
+[Read the main story →]({{ "/DataStory/" | relative_url }})

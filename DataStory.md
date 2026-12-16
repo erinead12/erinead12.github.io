@@ -9,6 +9,19 @@ feature_image: "/assets/flames.jpg"
 
 [← Back to the initial description]({{ "/" | relative_url }}#summary)
 
+After a few weeks of scrolling, Britney noticed the shadows lurking beneath the surface. What initially felt like harmless chitchat often sharpened into genuine hostility, and entire comment sections seemed to ignite with inexplicable rage. She started treating the platform like a living ecosystem, sketching out questions on the back of her notebooks to understand online toxicity.
+
+First, she watched how certain massive forums seemed to sit at the center of everything, constantly referenced by smaller ones. She wondered: "Does the overall sentiment of the links a subreddit sends and receives relate to its actual influence in the network—its PageRank?"
+
+## What's the price of hate? {#price-of-hate}
+
+<div class="guide">
+  <img src="{{ '/assets/stickman-britney-happy.png' | relative_url }}" alt="Stick figure">
+  <p class="guide__bubble">Let's do PageRank!</p>
+</div>
+
+*PageRank (Sofia + Nahuel) + graphique*
+
 ## The ones attacking are not the ones attacked {#main-story}
 
 <div class="guide">
@@ -19,15 +32,6 @@ feature_image: "/assets/flames.jpg"
 Ton texte ici.
 
 *20 subs produisent 52 % des liens négatifs (Valuthy). shitstatistssay attaque 18 subs sans être attaqué, et news est attaqué par 20 subs sans en attaquer aucun (Sofia). Graphique = ?*
-
-## What's the price of hate? {#price-of-hate}
-
-<div class="guide">
-  <img src="{{ '/assets/stickman-britney-happy.png' | relative_url }}" alt="Stick figure">
-  <p class="guide__bubble">Let's do PageRank!</p>
-</div>
-
-*PageRank (Sofia + Nahuel) + graphique*
 
 ## Being nice with the neighbour {#neighbour}
 
