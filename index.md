@@ -42,7 +42,7 @@ Our goal is to discover how a subreddit's popularity depends on different factor
 ## Data presentation {#data-presentation}
 
 <div class="guide">
-  <img src="{{ '/assets/stickman.png' | relative_url }}" alt="Stick figure">
+  <img src="{{ '/assets/stickman-britney-explore.png' | relative_url }}" alt="Stick figure">
   <p class="guide__bubble">Let's explore our data!</p>
 </div>
 
