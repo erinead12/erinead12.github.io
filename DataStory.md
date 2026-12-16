@@ -44,6 +44,8 @@ As she clicked from one niche board to the next, she noticed the tribal nature o
 
 *Work Valuthy ? + graphique*
 
+Britney worked hard. She needed a bit of rest, and decided to open her favourite (and famous) music app. As it was the beginning of December, she discovered a beautiful best-of of her music!
+
 ## Reddit Wrapped {#reddit-wrapped}
 
 <div class="wrapped-deck">
