@@ -131,7 +131,9 @@ Then she wondered: what if recovery isn't random, either? She tweaked the model 
 
 To make sure she wasn't fooling herself, Britney checked a subreddit that didn't sit at the top of the negative spreaders: r/hailcorporate, running the exact same 7-day infection simulations on positive and neutral links instead. The plots showed a similar structural pattern of cascading connections, proving that what looked like "contagion" in the SIR curves might actually just be the normal background hum of Reddit's busiest communities talking to each other.
 
-GRAPH 6et 7
+{% include graphs/graph_sir_6.html %}
+
+GRAPH 7
 
 #### The Peak That Wasn't
 
