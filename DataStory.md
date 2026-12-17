@@ -170,4 +170,8 @@ Does toxic language spread across Reddit like an epidemic? On paper, the classic
 
 ## Conclusion {#conclusion}
 
+Britney had started with a simple question: is Reddit toxic? After weeks of digging, she had four answers.
+
+Of course, her map has its limits. She only looked at 707 very active subreddits, the sentiment of each link comes from an algorithm, and everything she found shows that things go together, not that one causes the other.
+
 Online toxicity, Britney realized, isn't a neat, predictable virus passing along cross-links from one subreddit to the next. It is messier, more localized, and far more human than an epidemic curve can capture. And as she turned off her monitor, she knew that understanding the internet meant looking past the dramatic theories and listening closely to what the data actually says.
