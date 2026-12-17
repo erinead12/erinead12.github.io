@@ -119,7 +119,7 @@ But Britney was sceptical of pure probability. Real subreddits don't catch a vir
 
 Even when she gave the "fever" four times longer to linger (keeping the 7-day transmission window but stretching recovery out to a full month ($\gamma = 1/30$)), the outcome barely budged. The curve dragged out slightly longer as subreddits took more time to recover, yet the contagion still failed to spark a network-wide outbreak.
 
-GRAPH 3
+{% include graphs/graph_sir_3.html %}
 
 Then she wondered: what if recovery isn't random, either? She tweaked the model again, declaring that a subreddit only "recovers" if it goes completely silent, meaning sending no negative links for 7 days (and later testing a 30-day quiet window). Suddenly, the curves told a very different story. With a 7-day quiet rule, communities stayed chronically "infected" before eventually cooling off. When she stretched the required silence to 30 days, the infected count stayed stubbornly high, revealing that many subreddits weren't catching a passing fever from r/subredditdrama, they just never stopped sending negative links in the first place.
 
