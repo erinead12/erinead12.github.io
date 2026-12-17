@@ -82,14 +82,24 @@ Britney worked hard. She needed a bit of rest, and decided to open her favourite
 
 Digging deeper, Britney realized she could close her eyes and still guess which forum a post came from just by its rhythm, slang, and emotional temperature. Every board had a distinct linguistic fingerprint. She began to wonder if she could map the entire platform by its voice: could subreddits be grouped purely by the way they write—their vocabulary and underlying emotions—and would those linguistic clusters reveal a clear link to their levels of hostility?
 
-## Clustering {#clustering}
+## You are what you write {#you-are-what-you-write}
 
 <div class="guide">
   <img src="{{ '/assets/stickman-britney-groups.png' | relative_url }}" alt="Stick figure">
   <p class="guide__bubble">What are the different groups?</p>
 </div>
 
-*Link with who attacked and common users, the way people talk (Nahuel), emotion (Sofia) + graph*
+To find out, Britney used LIWC, a tool that counts the words of a text by category such as angry words, swear, sad or anxious words, "I", "you", "they". Each of the active subreddits of her network got its own writing profile, telling how much more or less than an average subreddit it uses each kind of word. Then she let the K-means algorithm sort the subreddits into groups with similar profiles. She confirms that the algorithm only looks at the tone but never at the topic. For instance, it has no idea that r/nba is about basketball.
+
+Different ways of writing came out:
+
+The one with shared interests (382 subreddits, like r/overwatch, r/nba, r/pokemongo or r/canada). This is the biggest group. It writes calmly, with fewer emotions and swear words than average.
+
+The one speaking of ideology or politics. With 229 subreddits, like r/the_donald, r/atheism, r/anarchism or r/vegan, it is the angriest group: Britney found more negative emotion, more anger, more swearing, and more talk about "they" than about "I". It is also very sure of itself and rarely hesitates.
+
+Finally, a last one that we could call identity. It has 95 subreddits, like r/self, r/casualconversation or r/aspergers, and it is the most personal group. It says "I" far more than anyone else, talks to "you", hesitates a lot, and shows more anxiety and sadness, but no more anger than average.
+
+{% include graphs/graph_clusters_map.html %}
 
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
 
