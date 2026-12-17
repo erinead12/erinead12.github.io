@@ -1,14 +1,4 @@
-# Site configuration
-# 1. Files excluded from Jekyll builds
-# 2. Installed Gems
-# 3. Gem settings
-# 4. Jekyll settings
-# 5. Default page settings
-# 6. Site settings
-# 7. Site favicons & manifest icons
-# 8. Site navigation
-
-# 1. Files excluded from Jekyll builds
+# Files that are not part of the website
 exclude:
 - README.md
 - LICENSE
@@ -16,54 +6,39 @@ exclude:
 - Gemfile.lock
 - .jekyll-cache
 
-# 2. Installed Gems
 plugins:
 - jekyll-sitemap
 - jekyll-seo-tag
 
-# 3. Gem settings
-author: LesAdarchistes # jekyll-seo-tag > default author
-
-# 4. Jekyll settings
 sass:
-  style: compressed # Style compression
-permalink: pretty  # Page addresses like /TheTeam/ instead of /TheTeam.html
+  style: compressed
+permalink: pretty # Page addresses like /TheTeam/ instead of /TheTeam.html
 
-# 5. Default page settings
+# Every page uses the "page" layout and this image when shared
 defaults:
   -
     scope:
       path: ""
     values:
-      image: "/assets/default-social-image.png" # Default image for sharing
+      image: "/assets/default-social-image.png"
   -
     scope:
       path: ""
       type: "pages"
     values:
-      layout: page # Set the default layout for pages
+      layout: page
 
-# 6. Site settings
-encoding: utf-8 # Make sure the encoding is right
-lang: en # Set the site language
-title: "Portrait of a Subreddit on Fire" # Site name or title, also used in jekyll-seo-tag
-logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
-description: "This website shows the datastory of portrait of a Subreddit on Fire" # Site description and default description, also used in jekyll-seo-tag
-url: "https://erinead12.github.io" # Site url, also used in jekyll-seo-tag
+# Site information
+encoding: utf-8
+lang: en
+title: "Portrait of a Subreddit on Fire"
+author: LesAdarchistes
+logo: "/assets/logos/logo.svg"
+description: "This website shows the datastory of portrait of a Subreddit on Fire"
+url: "https://erinead12.github.io"
 baseurl: ""
 
-# 7. Site favicons & manifest icons
-favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
-  16: '/assets/logos/logo@16px.png'
-  32: '/assets/logos/logo@32px.png'
-  96: '/assets/logos/logo@96px.png'
-  120: '/assets/logos/logo@120px.png'
-  144: '/assets/logos/logo@144px.png'
-  180: '/assets/logos/logo@180px.png'
-  512: '/assets/logos/logo@512px.png'
-  1024: '/assets/logos/logo@1024px.png'
-
-# 8. Site navigation
+# Links in the menu at the top
 navigation_header:
 - title: Home
   url: /
@@ -74,15 +49,12 @@ navigation_header:
 - title: Resources
   url: /resources/
 
+# Link at the bottom of every page
 navigation_footer:
 - title: Created by LesAdarchistes
   url: https://github.com/epfl-ada/ada2026-ada-2026-project-group-20
 
-
-# Load custom fonts from fonts.google.com etc
-#
-# TIP: Try to keep the number of urls as low to reduce the performance cost
-#      If multiple fonts can be requested in a single url opt for this
+# Font of the website (Google Fonts)
 fonts:
   preconnect_urls:
     - https://fonts.gstatic.com
