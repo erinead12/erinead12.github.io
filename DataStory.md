@@ -101,21 +101,21 @@ Finally, the most unsettling pattern emerged late one night. She was watching he
 
 Britney decided to stop guessing and start modeling. If hostility really traveled like a virus through cross-links, she figured she could map it using the tools of epidemiology. Treating subreddits like populations, negative links like contagious contact, and the classic SIR (Susceptible–Infected–Recovered) model as her microscope.
 
-### Finding "Patient Zero"
+#### Finding "Patient Zero"
 
 Before she could simulate an outbreak across the 707 subreddits in her curated network, Britney needed to find the ultimate superspreader. She couldn't just look at total link volume; she wanted a community with reach, persistence, and sheer activity. So, she crafted a heuristic spread score (combining unique targets, active days, and the log of total links) and ran it on the negative links alone.
 
 One name dominated all communities in the dark-mode glow of her screen: r/subredditdrama. With 5,872 negative links fired at 556 different communities over 1,192 active days, it was the undisputed epicentre of cross-link conflict. If a toxicity epidemic was going to start anywhere, it would start there.
 
-### Theory vs. Reality
+#### Theory vs. Reality
 
 First, Britney ran a classic theoretical SIR simulation starting from r/subredditdrama. She assumed a generous contagion: a $50\%$ chance of transmission per negative exposure ($\beta = 0.5$) and an average recovery time of about a month ($\gamma = 1/30$). The resulting curve looked terrifyingly familiar: a steep drop in susceptible communities, a dramatic wave of infections, and a quick march toward saturation.
 
-GRAPH 1
+{% include graphs/graph_sir_1.html %}
 
 But Britney was sceptical of pure probability. Real subreddits don't catch a virus just by rolling a dice; they show symptoms. So, she rebuilt her simulation with a stricter, data-driven rule: a targeted subreddit only counted as "infected" if it turned around and sent out its own negative link within 7 days of being hit. Under that rule, with a week-long recovery ($\gamma = 1/7$), the roaring wave collapsed into a quiet ripple. Most communities simply absorbed the hit and moved on.
 
-GRPH 2
+{% include graphs/graph_sir_2.html %}
 
 Even when she gave the "fever" four times longer to linger (keeping the 7-day transmission window but stretching recovery out to a full month ($\gamma = 1/30$)), the outcome barely budged. The curve dragged out slightly longer as subreddits took more time to recover, yet the contagion still failed to spark a network-wide outbreak.
 
@@ -125,13 +125,13 @@ Then she wondered: what if recovery isn't random, either? She tweaked the model 
 
 GRAPH 4 et 5
 
-### The Control Test: Can Positivity Go Viral?
+#### The Control Test: Can Positivity Go Viral?
 
 To make sure she wasn't fooling herself, Britney checked a subreddit that didn't sit at the top of the negative spreaders: r/hailcorporate, running the exact same 7-day infection simulations on positive and neutral links instead. The plots showed a similar structural pattern of cascading connections, proving that what looked like "contagion" in the SIR curves might actually just be the normal background hum of Reddit's busiest communities talking to each other.
 
 GRAPH 6et 7
 
-### The Peak That Wasn't
+#### The Peak That Wasn't
 
 Britney needed a real-world stress test. She plotted the weekly negative link count of r/subredditdrama to find its most violent moment in history. The spike jumped off the chart: the week of February 8, 2015.
 
@@ -145,7 +145,7 @@ In fact, when she looked closely at r/todayilearned (the subreddit attacked the 
 
 GRAPH 10
 
-### The Verdict
+#### The Verdict
 
 Britney closed her laptop and leaned back, the glow of the charts fading in the quiet room. What had started as a late-night rabbit hole about word frequency and rank in Romeo and Juliet had led her all the way to the invisible architecture of the internet. That left her with a far more surprising truth than the one she expected to find.
 
