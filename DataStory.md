@@ -101,6 +101,10 @@ Finally, a last one that we could call identity. It has 95 subreddits, like r/se
 
 {% include graphs/graph_clusters_map.html %}
 
+On this map, each dot is a subreddit, and two close dots write in a similar way. Tone alone was enough to put gaming and basketball side by side, while r/the_donald and r/mentalhealth ended up far apart. The groups overlap a bit at their borders: a subreddit there mixes two styles, so its group is a tendency more than a strict label.
+
+Graph: how each group writes (Sofia)
+
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
 
 ## Hate like a virus {#hate-like-a-virus}
