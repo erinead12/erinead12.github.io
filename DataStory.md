@@ -22,17 +22,6 @@ First, she watched how certain massive forums seemed to sit at the center of eve
 
 *PageRank (Sofia + Nahuel) + graphique*
 
-## The ones attacking are not the ones attacked {#main-story}
-
-<div class="guide">
-  <img src="{{ '/assets/stickman-britney-wondering.png' | relative_url }}" alt="Stick figure">
-  <p class="guide__bubble">Who are the ones frequently attacked?</p>
-</div>
-
-Ton texte ici.
-
-*20 subs produisent 52 % des liens négatifs (Valuthy). shitstatistssay attaque 18 subs sans être attaqué, et news est attaqué par 20 subs sans en attaquer aucun (Sofia). Graphique = ?*
-
 As she clicked from one niche board to the next, she noticed the tribal nature of the platform. Communities seemed protective of their own kind while treating outsiders with suspicion. It made her question the boundaries of digital empathy: are subreddits friendlier toward communities that look and act like them than toward distant, unfamiliar ones?
 
 ## Being nice with the neighbour {#neighbour}
@@ -47,6 +36,8 @@ As she clicked from one niche board to the next, she noticed the tribal nature o
 Britney worked hard. She needed a bit of rest, and decided to open her favourite (and famous) music app. As it was the beginning of December, she discovered a beautiful best-of of her music!
 
 ## Reddit Wrapped {#reddit-wrapped}
+
+*All the numbers of this Wrapped are counted across all of Reddit.*
 
 <div class="wrapped-deck">
   <div class="wrapped">
@@ -97,7 +88,7 @@ The one with shared interests (382 subreddits, like r/overwatch, r/nba, r/pokemo
 
 The one speaking of ideology or politics. With 229 subreddits, like r/the_donald, r/atheism, r/anarchism or r/vegan, it is the angriest group: Britney found more negative emotion, more anger, more swearing, and more talk about "they" than about "I". It is also very sure of itself and rarely hesitates.
 
-Finally, a last one that we could call identity. It has 95 subreddits, like r/self, r/casualconversation or r/aspergers, and it is the most personal group. It says "I" far more than anyone else, talks to "you", hesitates a lot, and shows more anxiety and sadness, but no more anger than average.
+Finally, a last one that we could call Personal / identity. It has 95 subreddits, like r/self, r/casualconversation or r/aspergers, and it is the most personal group. It says "I" far more than anyone else, talks to "you", hesitates a lot, and shows more anxiety and sadness, but no more anger than average.
 
 {% include graphs/graph_clusters_map.html %}
 
@@ -105,11 +96,11 @@ On this map, each dot is a subreddit, and two close dots write in a similar way.
 
 {% include graphs/graph_clusters_profile.html %}
 
-But Britney wondered if politics is a calm cluster.
+Looking at the map, Britney was surprised to find r/politics in the calm group.
 
 It is, and it makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
 
-But does writing angrily mean attacking more? Britney compared the groups with the links they send and receive. The two "loud" groups (Ideology and Personal together) are clearly more hostile: 17% of the links they send are negative, against 6% for the calm group, and 22% of the links they receive are negative, against 14%. The Ideology group is the most negative of all. These loud groups also have a lower PageRank: the communities that write with anger are also the ones that fight the most, and the ones that count the least in the network.
+But does writing angrily mean attacking more? Britney compared the groups with the links they send and receive. The two "loud" groups (Ideology and Personal / identity together) are clearly more hostile: 17% of the links they send are negative, against 6% for the calm group, and 22% of the links they receive are negative, against 14%. The Ideology group is the most negative of all. These loud groups also have a lower PageRank: the communities that write with anger are also the ones that fight the most, and the ones that count the least in the network.
 
 So yes, subreddits can be grouped by the way they write, and the way they write says a lot about how hostile they are. You are what you write.
 
