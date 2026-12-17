@@ -89,6 +89,8 @@ Looking at the map, Britney was surprised to find r/politics in the calm group.
 
 It makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
 
+{% include graphs/graph_feuds.html %}
+
 So yes, subreddits can be grouped by the way they write. You are what you write.
 
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
