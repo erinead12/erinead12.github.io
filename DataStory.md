@@ -141,15 +141,13 @@ Britney needed a real-world stress test. She plotted the weekly negative link co
 
 {% include graphs/graph_sir_8.html %}
 
-GRAPH 9
+{% include graphs/graph_sir_9.html %}
 
 She zoomed in on that single peak week and pulled the list of its top victims. Leading the pack was r/todayilearned, hit three times, followed closely by r/european, r/ainbow, r/movies, and r/askreddit (each hit twice). She overlaid all five victims' weekly negative link counts on top of r/subredditdrama's towering spike and held her breath, waiting to see the shockwave of retaliatory hostility ripple out after February 8.
 
 Nothing happened.
 
 In fact, when she looked closely at r/todayilearned (the subreddit attacked the most during r/subredditdrama's absolute peak), its outgoing negativity didn't spike at all. It was actually one of the calmest periods in its timeline.
-
-GRAPH 10
 
 #### The Verdict
 
