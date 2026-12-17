@@ -40,7 +40,7 @@ $bodyColour: #eef1f3;
 
 .typeset .questions {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
   margin: 2rem 0;
   padding: 0;
@@ -80,7 +80,6 @@ $bodyColour: #eef1f3;
   li:nth-child(1) { background-position: 0 0, 10% 45%; }
   li:nth-child(2) { background-position: 0 0, 40% 60%; }
   li:nth-child(3) { background-position: 0 0, 85% 25%; }
-  li:nth-child(4) { background-position: 0 0, 25% 75%; }
 
   // One card per row on small screens
   @media (max-width: 800px) {

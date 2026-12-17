@@ -30,12 +30,11 @@ This is Britney. Britney always thought the internet was just a place for aesthe
 
 At first, she was baffled by the wall of plain text, the bizarre inside jokes, and the ruthless efficiency of the upvote button. Yet within an hour, she had fallen down a rabbit hole of hyper-niche communities: from earnest advice on indoor ferns to heated debates over obscure 90s cartoons. For the first time online, nobody cared about her lighting, her filter, or her follower count; they only cared about what she had to say, and Britney realized she had just stumbled into the loud, unfiltered basement of the internet.
 
-She decided to go further and to explore how a subreddit’s popularity depended on different factors, such as the number of inbound and outbound links or the impact of negative comments. On this last point, she treated links between communities as vectors of disease transmission, to model how hateful or highly polarized language spreads across the platform.
+She decided to go further and to explore how subreddits talk to each other, and the impact of negative comments. On this last point, she treated links between communities as vectors of disease transmission, to model how hateful or highly polarized language spreads across the platform.
 
 ## Research questions {#research-questions}
 
 <ol class="questions">
-  <li><a href="{{ "/DataStory/" | relative_url }}#price-of-hate">How does a subreddit’s overall sentiment of the links it sends and receives relate to the influence in the network (its PageRank)?</a></li>
   <li><a href="{{ "/DataStory/" | relative_url }}#neighbour">Are subreddits friendlier toward communities that look like them than toward distant ones?</a></li>
   <li><a href="{{ "/DataStory/" | relative_url }}#you-are-what-you-write">Can we group subreddits by the way they write (vocabulary and emotions), and are these groups linked to their hostility?</a></li>
   <li><a href="{{ "/DataStory/" | relative_url }}#hate-like-a-virus">Does toxic behaviour spread from one community to another through cross-links, and can an epidemic model like SIR reproduce the observed spread?</a></li>

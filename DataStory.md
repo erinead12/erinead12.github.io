@@ -11,17 +11,6 @@ feature_image: "/assets/flames.jpg"
 
 After a few weeks of scrolling, Britney noticed the shadows lurking beneath the surface. What initially felt like harmless chitchat often sharpened into genuine hostility, and entire comment sections seemed to ignite with inexplicable rage. She started treating the platform like a living ecosystem, sketching out questions on the back of her notebooks to understand online toxicity.
 
-First, she watched how certain massive forums seemed to sit at the center of everything, constantly referenced by smaller ones. She wondered: "Does the overall sentiment of the links a subreddit sends and receives relate to its actual influence in the network—its PageRank?"
-
-## What's the price of hate? {#price-of-hate}
-
-<div class="guide">
-  <img src="{{ '/assets/stickman-britney-happy.png' | relative_url }}" alt="Stick figure">
-  <p class="guide__bubble">Let's do PageRank!</p>
-</div>
-
-*PageRank (Sofia + Nahuel) + graphique*
-
 As she clicked from one niche board to the next, she noticed the tribal nature of the platform. Communities seemed protective of their own kind while treating outsiders with suspicion. It made her question the boundaries of digital empathy: are subreddits friendlier toward communities that look and act like them than toward distant, unfamiliar ones?
 
 ## Being nice with the neighbour {#neighbour}
@@ -100,7 +89,7 @@ Looking at the map, Britney was surprised to find r/politics in the calm group.
 
 It is, and it makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
 
-But does writing angrily mean attacking more? Britney compared the groups with the links they send and receive. The two "loud" groups (Ideology and Personal / identity together) are clearly more hostile: 17% of the links they send are negative, against 6% for the calm group, and 22% of the links they receive are negative, against 14%. The Ideology group is the most negative of all. These loud groups also have a lower PageRank: the communities that write with anger are also the ones that fight the most, and the ones that count the least in the network.
+But does writing angrily mean attacking more? Britney compared the groups with the links they send and receive. The two "loud" groups (Ideology and Personal / identity together) are clearly more hostile: 17% of the links they send are negative, against 6% for the calm group, and 22% of the links they receive are negative, against 14%. The Ideology group is the most negative of all. The communities that write with anger are also the ones that fight the most.
 
 So yes, subreddits can be grouped by the way they write, and the way they write says a lot about how hostile they are. You are what you write.
 
