@@ -89,9 +89,19 @@ Looking at the map, Britney was surprised to find r/politics in the calm group.
 
 It makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
 
+#### Who fights whom?
+
+Britney wanted to see these angry voices in action. She looked for feuds. Those ones are pairs of subreddits that sent each other at least 10 negative links, with at least one of them in the Ideology / politics group. She found 275 of them.
+
+The biggest feuds are not random. They oppose communities built against each other: r/amrsucks and r/againstmensrights, r/exmuslim and r/islam, r/buttcoin and r/btc, r/gamerghazi and r/kotakuinaction. Some even seem to exist mainly to mock the other side.
+
+But feuds rarely seem to be a fair fight. r/amrsucks sent 89 negative links to r/againstmensrights and only got 8 back. Only 49 of the 275 feuds are mutual, with both sides sending at least 3 negative links. In the other 226, one side attacks and the other barely answers, or never does.
+
 {% include graphs/graph_feuds.html %}
 
-So yes, subreddits can be grouped by the way they write. You are what you write.
+Some subreddits are only targets: r/news has the most enemies (21 feuds) and received 402 negative links from them, yet it almost never fights back. Others are pure attackers, like r/shitstatistssay, which sent 438.
+
+So yes, subreddits can be grouped by the way they write, and the way they write says a lot about how hostile they are. You are what you write.
 
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
 
