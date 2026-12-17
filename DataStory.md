@@ -133,7 +133,7 @@ To make sure she wasn't fooling herself, Britney checked a subreddit that didn't
 
 {% include graphs/graph_sir_6.html %}
 
-GRAPH 7
+{% include graphs/graph_sir_7.html %}
 
 #### The Peak That Wasn't
 
