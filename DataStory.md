@@ -103,7 +103,15 @@ Finally, a last one that we could call identity. It has 95 subreddits, like r/se
 
 On this map, each dot is a subreddit, and two close dots write in a similar way. Tone alone was enough to put gaming and basketball side by side, while r/the_donald and r/mentalhealth ended up far apart. The groups overlap a bit at their borders: a subreddit there mixes two styles, so its group is a tendency more than a strict label.
 
-Graph: how each group writes (Sofia)
+{% include graphs/graph_clusters_profile.html %}
+
+But Britney wondered if politics is a calm cluster.
+
+It is, and it makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
+
+But does writing angrily mean attacking more? Britney compared the groups with the links they send and receive. The two "loud" groups (Ideology and Personal together) are clearly more hostile: 17% of the links they send are negative, against 6% for the calm group, and 22% of the links they receive are negative, against 14%. The Ideology group is the most negative of all. These loud groups also have a lower PageRank: the communities that write with anger are also the ones that fight the most, and the ones that count the least in the network.
+
+So yes, subreddits can be grouped by the way they write, and the way they write says a lot about how hostile they are. You are what you write.
 
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
 
