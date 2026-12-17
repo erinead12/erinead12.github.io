@@ -109,15 +109,15 @@ One name dominated all communities in the dark-mode glow of her screen: r/subred
 
 #### Theory vs. Reality
 
-First, Britney ran a classic theoretical SIR simulation starting from r/subredditdrama. She assumed a generous contagion: a $50\%$ chance of transmission per negative exposure ($\beta = 0.5$) and an average recovery time of about a month ($\gamma = 1/30$). The resulting curve looked terrifyingly familiar: a steep drop in susceptible communities, a dramatic wave of infections, and a quick march toward saturation.
+First, Britney ran a classic theoretical SIR simulation starting from r/subredditdrama. She assumed a generous contagion: a 50% chance of transmission per negative exposure (β = 0.5) and an average recovery time of about a month (γ = 1/30). The resulting curve looked terrifyingly familiar: a steep drop in susceptible communities, a dramatic wave of infections, and a quick march toward saturation.
 
 {% include graphs/graph_sir_1.html %}
 
-But Britney was sceptical of pure probability. Real subreddits don't catch a virus just by rolling a dice; they show symptoms. So, she rebuilt her simulation with a stricter, data-driven rule: a targeted subreddit only counted as "infected" if it turned around and sent out its own negative link within 7 days of being hit. Under that rule, with a week-long recovery ($\gamma = 1/7$), the roaring wave collapsed into a quiet ripple. Most communities simply absorbed the hit and moved on.
+But Britney was sceptical of pure probability. Real subreddits don't catch a virus just by rolling a dice; they show symptoms. So, she rebuilt her simulation with a stricter, data-driven rule: a targeted subreddit only counted as "infected" if it turned around and sent out its own negative link within 7 days of being hit. Under that rule, with a week-long recovery (γ = 1/7), the roaring wave collapsed into a quiet ripple. Most communities simply absorbed the hit and moved on.
 
 {% include graphs/graph_sir_2.html %}
 
-Even when she gave the "fever" four times longer to linger (keeping the 7-day transmission window but stretching recovery out to a full month ($\gamma = 1/30$)), the outcome barely budged. The curve dragged out slightly longer as subreddits took more time to recover, yet the contagion still failed to spark a network-wide outbreak.
+Even when she gave the "fever" four times longer to linger (keeping the 7-day transmission window but stretching recovery out to a full month (γ = 1/30)), the outcome barely budged. The curve dragged out slightly longer as subreddits took more time to recover, yet the contagion still failed to spark a network-wide outbreak.
 
 {% include graphs/graph_sir_3.html %}
 
@@ -141,13 +141,13 @@ Britney needed a real-world stress test. She plotted the weekly negative link co
 
 {% include graphs/graph_sir_8.html %}
 
-{% include graphs/graph_sir_9.html %}
-
 She zoomed in on that single peak week and pulled the list of its top victims. Leading the pack was r/todayilearned, hit three times, followed closely by r/european, r/ainbow, r/movies, and r/askreddit (each hit twice). She overlaid all five victims' weekly negative link counts on top of r/subredditdrama's towering spike and held her breath, waiting to see the shockwave of retaliatory hostility ripple out after February 8.
 
 Nothing happened.
 
 In fact, when she looked closely at r/todayilearned (the subreddit attacked the most during r/subredditdrama's absolute peak), its outgoing negativity didn't spike at all. It was actually one of the calmest periods in its timeline.
+
+{% include graphs/graph_sir_9.html %}
 
 #### The Verdict
 
@@ -155,6 +155,6 @@ Britney closed her laptop and leaned back, the glow of the charts fading in the 
 
 Does toxic language spread across Reddit like an epidemic? On paper, the classic SIR model makes it easy to believe it does: feed a network enough assumptions, and the curves will always look like a plague. Yet when Britney held those curves up against the messy reality of the data, the contagion vanished. The communities that seemed chronically "infected" weren't catching a fever from a single superspreader; they simply carried their own baseline hostility. And when the platform's loudest drama hub hit its absolute peak, its primary target didn't retaliate but stayed remarkably calm.
 
-Online toxicity, Britney realized, isn't a neat, predictable virus passing along cross-links from one subreddit to the next. It is messier, more localized, and far more human than an epidemic curve can capture. And as she turned off her monitor, she knew that understanding the internet meant looking past the dramatic theories and listening closely to what the data actually says.
-
 ## Conclusion {#conclusion}
+
+Online toxicity, Britney realized, isn't a neat, predictable virus passing along cross-links from one subreddit to the next. It is messier, more localized, and far more human than an epidemic curve can capture. And as she turned off her monitor, she knew that understanding the internet meant looking past the dramatic theories and listening closely to what the data actually says.
