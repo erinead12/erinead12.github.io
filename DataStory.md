@@ -139,7 +139,9 @@ To make sure she wasn't fooling herself, Britney checked a subreddit that didn't
 
 Britney needed a real-world stress test. She plotted the weekly negative link count of r/subredditdrama to find its most violent moment in history. The spike jumped off the chart: the week of February 8, 2015.
 
-GRAPH 8 et 9
+{% include graphs/graph_sir_8.html %}
+
+GRAPH 9
 
 She zoomed in on that single peak week and pulled the list of its top victims. Leading the pack was r/todayilearned, hit three times, followed closely by r/european, r/ainbow, r/movies, and r/askreddit (each hit twice). She overlaid all five victims' weekly negative link counts on top of r/subredditdrama's towering spike and held her breath, waiting to see the shockwave of retaliatory hostility ripple out after February 8.
 
