@@ -103,7 +103,7 @@ On this map, each dot is a subreddit, and two close dots write in a similar way.
 
 Looking at the map, Britney was surprised to find r/politics in the calm group.
 
-It makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
+One possible explanation is that r/politics is a huge, general subreddit where people from every side meet, so its tone may average out, while the smaller, more militant communities sound angrier.
 
 {% include graphs/graph_clusters_profile.html %}
 
