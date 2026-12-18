@@ -130,17 +130,7 @@ But feuds rarely seem to be a fair fight. r/amrsucks sent 89 negative links to r
 
 Some subreddits are only targets: r/news has the most enemies (21 feuds) and received 402 negative links from them, yet it almost never fights back. Others are pure attackers, like r/shitstatistssay, which sent 438.
 
-Britney tried another way of grouping subreddits: not by how they write, but by where they send their links. Two subreddits are close if they link to the same communities. Without reading a single post, the algorithm found clear topics: the 20 NFL teams ended up together, the video games formed their own group, and so did the cities. But the most surprising group was politics. r/sandersforpresident, r/hillaryclinton, r/altright and r/enoughtrumpspam all landed in the same cluster. Enemies talk about the same things, and point at the same places. Being close on the map does not mean being friends.
-
-{% include graphs/graph_clusters_links.html %}
-
-In this map, each dot is a subreddit, and two dots are close when they send links to the same communities. The colours show the 8 groups found by the algorithm. The big labelled dots are some of the best-known subreddits. The axes have no meaning of their own: they only help to draw the groups on a flat map.
-
-Britney then grouped the same subreddits a third way: by the users they share. Two subreddits are close when the same people post in both. The families are clear again: the gamers, the sports fans, the people looking for advice, the politics subreddits and the drama subreddits each have their own corner. But this time, r/the_donald and r/politics end up in different groups. They point at the same places, but they are not the same people. Talking about the same things does not mean belonging to the same crowd.
-
-{% include graphs/graph_clusters_users.html %}
-
-Whatever the method, subreddits fall into clear families. And the way they write says a lot about how hostile they are. You are what you write.
+So yes, subreddits can be grouped by the way they write, and the way they write says a lot about how hostile they are. You are what you write.
 
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
 
