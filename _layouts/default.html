@@ -22,16 +22,12 @@
     {% include site-favicons.html %}
 
     {% include site-fonts.html %}
-
-    {% include site-before-start.html %}
   </head>
 
   <body class="layout-{{ page.layout }}{% if page.title %}  {{ page.title | slugify }}{% endif %}">
     {% include site-icons.svg %}
 
     {{ content }}
-
-    {% include site-before-end.html %}
   </body>
 
 </html>

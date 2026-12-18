@@ -4,17 +4,6 @@ title: "Resources"
 permalink: /resources/
 ---
 
-<style>
-.resources { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 2rem 0; }
-.resource { flex: 0 1 280px; padding: 2rem 1rem; text-align: center; border: 1px solid #e3e3e3; border-radius: 8px; color: inherit; background-image: none; }
-.resource:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); }
-.resource .icon { width: 72px; height: 72px; border-radius: 50%; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; }
-.resource .icon svg { width: 32px; height: 32px; }
-.resource .name { display: block; font-size: 1.4rem; margin-bottom: 0.4rem; }
-.resource .desc { display: block; font-size: 0.9rem; opacity: 0.7; }
-@media (max-width: 700px) { .resource { flex-basis: 100%; } }
-</style>
-
 Find out which data and code we used and how we accessed it, including our main dataset:
 
 <div class="resources">

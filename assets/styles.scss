@@ -320,3 +320,98 @@ $reddit-dark: #1a1a1b;
   border-style: solid;
   border-color: transparent #eef1f3 transparent transparent;
 }
+
+// Meet the team: one card per member
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.member {
+  flex: 0 1 33.333%;
+  box-sizing: border-box;
+  margin: -1px 0 0 -1px;
+  padding: 2rem 1rem;
+  border: 1px solid #e3e3e3;
+  text-align: center;
+
+  .name {
+    display: block;
+    margin-bottom: .6rem;
+    font-size: 1.4rem;
+  }
+}
+
+// Round picture of each member
+.avatar {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  overflow: hidden;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+// Resources: one card per link
+.resources {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.resource {
+  flex: 0 1 280px;
+  padding: 2rem 1rem;
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  color: inherit;
+  background-image: none;
+  text-align: center;
+
+  .name {
+    display: block;
+    margin-bottom: .4rem;
+    font-size: 1.4rem;
+  }
+
+  .desc {
+    display: block;
+    font-size: .9rem;
+    opacity: .7;
+  }
+}
+
+// Round icon on top of each resource
+.resource .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+
+  svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+// One card per row on small screens
+@media (max-width: 700px) {
+  .member,
+  .resource {
+    flex-basis: 100%;
+  }
+}
