@@ -51,8 +51,16 @@ Let’s start by exploring our data and becoming familiar with them. Our data co
 
 Since we wanted to analyze the negativity of the graph, we identified a subnetwork representing a substantial portion of the negativity. We first kept only the negative links and took the largest group of subreddits that can all reach each other through them. From that, we only kept nodes with more than five negative incoming AND outgoing edges. Why more than five? Honestly, it was difficult to decide how to keep only the “active” subreddits, but we liked the resulting statistics and kept the subnetwork. This leaves 707 subreddits, about 1% of the whole network, but they exchange 50% of all negative links among themselves. Counting the links with at least one end in the subnetwork, this rises to almost 90%.
 
-{% include graphs/graph_links.html %}
+The graph below compares three networks: the whole of Reddit, the links that touch our subnetwork (at least one end inside it), and the subnetwork itself. On Reddit, only about 1 link out of 10 is negative. Yet our subnetwork, with only 1% of the subreddits, holds a quarter of all the links and about half of the negative ones. Negativity is not spread everywhere: it lives in a small corner of Reddit.
 
-{% include graphs/graph_subnetwork.html %}
+{% include graphs/graph_data_comparison.html %}
+
+How do these subreddits behave? In the next graph, each dot is a subreddit, placed by how many links it sends (left to right) and how many it receives (bottom to top). Our subnetwork removed most of the quiet subreddits: a typical one there sends and receives about 120 links, against only 1 on the whole of Reddit. And in the subnetwork, sending and receiving go together much more than on the whole of Reddit: the subreddits that talk a lot are also the ones others talk about.
+
+{% include graphs/graph_data_source_target.html %}
+
+Finally, who are the big names? The last graph shows the 10 biggest subreddits by links sent, links received and PageRank, a score of how central a subreddit is in the network. The ones that receive the most, like r/askreddit, r/iama or r/worldnews, are huge general subreddits. The ones that send the most, like r/subredditdrama, r/bestof or r/shitredditsays, exist mainly to talk about other subreddits. We will meet many of them again in the story.
+
+{% include graphs/graph_data_top10.html %}
 
 [Read the main story →]({{ "/DataStory/" | relative_url }})
