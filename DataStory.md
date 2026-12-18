@@ -194,14 +194,20 @@ Does toxic language spread across Reddit like an epidemic? On paper, the classic
 
 ## Conclusion {#conclusion}
 
-Britney had started with a simple question: is Reddit toxic? After weeks of digging, she had three answers.
+Britney had started with a simple question: *is Reddit toxic?* After weeks of digging, she realized that the answer was far more complicated than a simple yes or no.
 
-Communities are kinder to those who look like them: the closer two subreddits are, the less hostile their links, especially between close neighbours. The way a community writes says a lot about how it behaves: the angry, "they"-focused voices of ideology and politics are also the ones that fight the most. And yet, hostility does not spread like a virus: even the loudest drama hub could not start an epidemic, and its victims stayed calm.
+First, she discovered that **hostility is not distributed equally across communities**. Subreddits sharing many users tend to exchange fewer negative links, especially when they are very close. But this friendliness has its limits: for most communities, sharing a few more users makes little difference. It is only among the closest neighbours that hostility noticeably drops.
 
-The neighbours surprised her. Subreddits are not a little kinder to everyone who looks a bit like them: for most pairs, hostility stays the same. It is only with their closest family, the ones that share the same users, that they become really friendly. And even without the big drama subreddits, these close neighbours stay about twice as kind to each other as the most distant ones.
+Then, she found that **the way communities write reflects how they interact**. Subreddits characterized by anger, negative emotions, and assertive language tend to send more hostile links than those with calmer linguistic profiles. Yet these patterns describe associations, not causes. Angry language does not necessarily make a community hostile, just as belonging to a political subreddit does not automatically mean engaging in conflict.
 
-Put together, these answers tell one story. Online toxicity is not a disease that jumps from one community to the next. It is a trait that each community carries, written into its tone and its habits.
+Finally, Britney explored perhaps the most intriguing question: **can hostility spread from one community to another, like a virus?** The theoretical SIR model suggested that a single highly connected subreddit could trigger a widespread outbreak. But when she introduced the actual timing of negative interactions, the epidemic-like pattern largely disappeared. Even during r/subredditdrama's most active week, its main targets showed no clear surge in retaliatory hostility.
 
-Of course, her map has its limits. She only looked at 707 very active subreddits, the sentiment of each link comes from an algorithm, and everything she found shows that things go together, not that one causes the other.
+This does not prove that online hostility never spreads. It suggests something more subtle: **the interactions observed in this dataset do not provide convincing evidence of the kind of widespread contagion predicted by a simple epidemic model.**
 
-Online toxicity, Britney realized, isn't a neat, predictable virus passing along cross-links from one subreddit to the next. It is messier, more localized, and far more human than an epidemic curve can capture. And as she turned off her monitor, she knew that understanding the internet meant looking past the dramatic theories and listening closely to what the data actually says.
+Of course, Britney knew her investigation had its limits. Her network was not a random sample of Reddit: it focused on 707 highly active subreddits already involved in negative interactions. Moreover, negative links were identified through sentiment classification, meaning that criticism or disagreement could sometimes be mistaken for hostility. And while the patterns she observed revealed interesting associations, they could not establish causality.
+
+Still, one picture emerged from her journey. Within this particularly conflict-heavy corner of Reddit, negative interactions appeared to be associated with community proximity and linguistic characteristics, while the temporal analysis provided little evidence of widespread epidemic-like propagation.
+
+**Perhaps online hostility is not simply something that spreads from one community to another. Understanding it may require looking more closely at the communities involved, the language they use, and the relationships connecting them.**
+
+And as Britney finally closed her laptop, she realized that the most interesting discovery was not how easily hostility could spread, but how often it seemed to stop.
