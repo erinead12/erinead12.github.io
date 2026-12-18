@@ -22,8 +22,6 @@ As she clicked from one niche board to the next, she noticed the tribal nature o
 
 To answer, Britney needed a way to measure how close two subreddits are. She used their users: two subreddits are neighbours if the same people post in both. For example, the closest neighbours of r/nba are r/lakers and r/warriors, and those of r/politics are r/politicaldiscussion and r/progressive. She then sorted all the links of her network into ten groups, from the most distant pairs to the closest ones, and counted how many of them were negative.
 
-To see what these families look like, Britney grouped the subreddits by the users they share. In the map below, two subreddits are close when they share the same users, and each colour is one of the 8 groups. The groups make sense at once: the gamers, the sports fans, the people looking for advice, the politics subreddits and the drama subreddits each form their own family. These are the neighbours she was talking about.
-
 {% include graphs/graph_clusters_users.html %}
 
 The next graph compares how close the two ends of each link are, for friendly links (green) and hostile ones (orange). Friendly links connect slightly closer subreddits on average, but the two curves overlap a lot: the difference only shows among very close pairs.
@@ -128,8 +126,6 @@ But feuds rarely seem to be a fair fight. r/amrsucks sent 89 negative links to r
 Some subreddits are only targets: r/news has the most enemies (21 feuds) and received 402 negative links from them, yet it almost never fights back. Others are pure attackers, like r/shitstatistssay, which sent 438.
 
 Britney tried another way of grouping subreddits: not by how they write, but by where they send their links. Two subreddits are close if they link to the same communities. Without reading a single post, the algorithm found clear topics: the 20 NFL teams ended up together, the video games formed their own group, and so did the cities. But the most surprising group was politics. r/sandersforpresident, r/hillaryclinton, r/altright and r/enoughtrumpspam all landed in the same cluster. Enemies talk about the same things, and point at the same places. Being close on the map does not mean being friends.
-
-In this map, each dot is a subreddit, and two dots are close when they send links to the same communities. The colours show the 8 groups found by the algorithm. The big labelled dots are some of the best-known subreddits. The axes have no meaning of their own: they only help to draw the groups on a flat map.
 
 {% include graphs/graph_clusters_links.html %}
 
