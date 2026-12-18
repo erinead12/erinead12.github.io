@@ -51,8 +51,6 @@ Let’s start by exploring our data and becoming familiar with them. Our data co
 
 Since we wanted to analyze the negativity of the graph, we identified a subnetwork representing a substantial portion of the negativity. We first kept only the negative links and took the largest group of subreddits that can all reach each other through them. From that, we only kept nodes with more than five negative incoming AND outgoing edges. Why more than five? Honestly, it was difficult to decide how to keep only the “active” subreddits, but we liked the resulting statistics and kept the subnetwork. This leaves 707 subreddits, about 1% of the whole network, but they exchange 50% of all negative links among themselves. Counting the links with at least one end in the subnetwork, this rises to almost 90%.
 
-{% include graphs/graph_links.html %}
-
-{% include graphs/graph_subnetwork.html %}
+{% include graphs/graph_data_comparison.html %}
 
 [Read the main story →]({{ "/DataStory/" | relative_url }})
