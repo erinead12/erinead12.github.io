@@ -22,13 +22,19 @@ As she clicked from one niche board to the next, she noticed the tribal nature o
 
 To answer, Britney needed a way to measure how close two subreddits are. She used their users: two subreddits are neighbours if the same people post in both. For example, the closest neighbours of r/nba are r/lakers and r/warriors, and those of r/politics are r/politicaldiscussion and r/progressive. She then sorted all the links of her network into ten groups, from the most distant pairs to the closest ones, and counted how many of them were negative.
 
+The first graph compares how close the two ends of each link are, for friendly links (green) and hostile ones (orange). Friendly links connect slightly closer subreddits on average, but the two curves overlap a lot: the difference only shows among very close pairs.
+
 {% include graphs/graph_homophily_kde.html %}
+
+The second graph shows, for each of the ten groups, the share of links that are negative.
 
 {% include graphs/graph_homophily_deciles.html %}
 
 The answer is yes, but mostly for close family. Between the most distant subreddits, 1 link out of 5 is negative (20%). Between the closest neighbours, it falls to about 1 out of 11 (9%). Yet the drop is not gradual: for most pairs, hostility barely moves and stays around 18 to 20%. It only really falls among the closest neighbours.
 
 Could it just be the big drama subreddits attacking everyone far away? Britney removed the 20 subreddits that send half of all the negative links, like r/subredditdrama. Hostility went down everywhere, but the closest neighbours were still about twice as kind as the most distant ones. And looking at each subreddit on its own, most of them (59%) send their friendly links to closer communities than their hostile ones.
+
+In this graph, the orange line uses all the links, the blue one removes the 20 biggest haters, and the green one counts each pair of subreddits only once, however many links they exchange. In all three, the closest neighbours are the least hostile.
 
 {% include graphs/graph_homophily_robustness.html %}
 
@@ -100,6 +106,8 @@ Looking at the map, Britney was surprised to find r/politics in the calm group.
 It makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
 
 {% include graphs/graph_clusters_profile.html %}
+
+This heatmap shows how each group writes: orange means the group uses these words more than an average subreddit, blue means less. The Personal / identity group says "I" far more than anyone else (+1.6), while the Ideology / politics group shows the most anger (+0.9).
 
 Writing angrily also goes with fighting more. In the Ideology / politics and Personal / identity groups, 17% of the links sent are negative, against 6% in the calm Shared interests group, and the Ideology / politics group is the most negative of all.
 
