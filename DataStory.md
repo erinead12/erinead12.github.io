@@ -20,7 +20,13 @@ As she clicked from one niche board to the next, she noticed the tribal nature o
   <p class="guide__bubble">I hate everyone but my neighbour!</p>
 </div>
 
-*Work Valuthy ? + graphique*
+To answer, Britney needed a way to measure how close two subreddits are. She used their users: two subreddits are neighbours if the same people post in both. For example, the closest neighbours of r/nba are r/lakers and r/warriors, and those of r/politics are r/politicaldiscussion and r/progressive. She then sorted all the links of her network into ten groups, from the most distant pairs to the closest ones, and counted how many of them were negative.
+
+The answer is yes, but mostly for close family. Between the most distant subreddits, 1 link out of 5 is negative (20%). Between the closest neighbours, it falls to about 1 out of 11 (9%). Yet the drop is not gradual: for most pairs, hostility barely moves and stays around 18 to 20%. It only really falls among the closest neighbours.
+
+Could it just be the big drama subreddits attacking everyone far away? Britney removed the 20 subreddits that send half of all the negative links, like r/subredditdrama. Hostility went down everywhere, but the closest neighbours were still about twice as kind as the most distant ones. And looking at each subreddit on its own, most of them (59%) send their friendly links to closer communities than their hostile ones.
+
+So yes, subreddits are nicer to the ones that look like them. They don't attack everyone else more, they just save their kindness for their own family.
 
 Britney worked hard. She needed a bit of rest, and decided to open her favourite (and famous) music app. As it was the beginning of December, she discovered a beautiful best-of of her music!
 
@@ -169,7 +175,7 @@ Does toxic language spread across Reddit like an epidemic? On paper, the classic
 
 ## Conclusion {#conclusion}
 
-Britney had started with a simple question: is Reddit toxic? After weeks of digging, she had four answers.
+Britney had started with a simple question: is Reddit toxic? After weeks of digging, she had three answers.
 
 Of course, her map has its limits. She only looked at 707 very active subreddits, the sentiment of each link comes from an algorithm, and everything she found shows that things go together, not that one causes the other.
 
