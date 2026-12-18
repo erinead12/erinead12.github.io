@@ -44,7 +44,7 @@ Britney worked hard. She needed a bit of rest, and decided to open her favourite
 
 ## Reddit Wrapped {#reddit-wrapped}
 
-*All the numbers of this Wrapped are counted across all of Reddit.*
+*All the numbers of this Wrapped are counted across all of Reddit, except the last one, counted only within the 707 subreddits of our network.*
 
 <div class="wrapped-deck">
   <div class="wrapped">
@@ -69,10 +69,17 @@ Britney worked hard. She needed a bit of rest, and decided to open her favourite
       <span class="wrapped__unit">negative links in one direction</span>
       <span class="wrapped__name">r/trendingsubreddits → r/changelog</span>
     </div>
+    <div class="wrapped__card wrapped__card--orange">
+      <span class="wrapped__brand">Reddit Wrapped</span>
+      <span class="wrapped__title">Most talked about</span>
+      <span class="wrapped__value">11940</span>
+      <span class="wrapped__unit">links received in the 707 subreddits</span>
+      <span class="wrapped__name">r/askreddit</span>
+    </div>
   </div>
   <div class="wrapped__controls">
     <button class="wrapped__btn wrapped__prev">&#8592;</button>
-    <span class="wrapped__counter">1 / 3</span>
+    <span class="wrapped__counter">1 / 4</span>
     <button class="wrapped__btn wrapped__next">&#8594;</button>
   </div>
 </div>
@@ -133,7 +140,7 @@ Britney then grouped the same subreddits a third way: by the users they share. T
 
 {% include graphs/graph_clusters_users.html %}
 
-So yes, subreddits can be grouped by the way they write, and the way they write says a lot about how hostile they are. You are what you write.
+Whatever the method, subreddits fall into clear families. And the way they write says a lot about how hostile they are. You are what you write.
 
 Finally, the most unsettling pattern emerged late one night. She was watching her favorite TV show when she started feeling bad. Stomach cramps, headache... She went to Doctor Luke the day after, and asked herself while sitting in the waiting room: what if toxic behaviour actually spread from one community to another through cross-links, and looked like a classic epidemic model, like SIR?
 
