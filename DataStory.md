@@ -38,7 +38,7 @@ In this graph, the orange line uses all the links, the blue one removes the 20 b
 
 {% include graphs/graph_homophily_robustness.html %}
 
-So yes, subreddits are nicer to the ones that look like them. They save their kindness for their own family.
+Subreddits that share more users tend to exchange fewer negative links, especially among the closest pairs. They save their kindness for their own family.
 
 Britney worked hard. She needed a bit of rest, and decided to open her favourite (and famous) music app. As it was the beginning of December, she discovered a beautiful best-of of her music!
 
@@ -113,11 +113,11 @@ Writing angrily also goes with fighting more. In the Ideology / politics and Per
 
 #### Who fights whom?
 
-Britney wanted to see these angry voices in action. She looked for feuds. Those ones are pairs of subreddits that sent each other at least 10 negative links, with at least one of them in the Ideology / politics group. She found 275 of them.
+Britney wanted to see these angry voices in action. She looked for feuds. Feuds are pairs of subreddits that exchanged at least 10 negative links in total, with at least one of them in the Ideology / politics group. She found 275 of them.
 
 The biggest feuds of this group are not random. They oppose communities built against each other: r/amrsucks and r/againstmensrights, r/exmuslim and r/islam, r/buttcoin and r/btc, r/gamerghazi and r/kotakuinaction. Some even seem to exist mainly to mock the other side.
 
-But feuds rarely seem to be a fair fight. r/amrsucks sent 89 negative links to r/againstmensrights and only got 8 back. Only 49 of the 275 feuds are mutual, with both sides sending at least 3 negative links. In the other 226, one side attacks and the other barely answers, or never does.
+But feuds rarely seem to be a fair fight. r/amrsucks sent 89 negative links to r/againstmensrights and only got 8 back. In most of them, one side attacks and the other barely answers, or never does.
 
 {% include graphs/graph_feuds.html %}
 
@@ -139,7 +139,7 @@ Britney decided to stop guessing and start modeling. If hostility really travele
 
 Before she could simulate an outbreak across the 707 subreddits in her curated network, Britney needed to find the ultimate superspreader. She couldn't just look at total link volume; she wanted a community with reach, persistence, and sheer activity. So, she crafted a heuristic spread score (combining unique targets, active days, and the log of total links) and ran it on the negative links alone.
 
-One name dominated all communities in the dark-mode glow of her screen: r/subredditdrama. With 5,872 negative links fired at 556 different communities over 1,192 active days, it was the undisputed epicentre of cross-link conflict. If a toxicity epidemic was going to start anywhere, it would start there.
+One name dominated all communities in the dark-mode glow of her screen: r/subredditdrama. On its own, this single subreddit fired 5,872 negative links at 556 different communities over 1,192 active days. It was the undisputed epicentre of cross-link conflict. If a toxicity epidemic was going to start anywhere, it would start there.
 
 #### Theory vs. Reality
 
