@@ -181,6 +181,8 @@ Does toxic language spread across Reddit like an epidemic? On paper, the classic
 
 ## Conclusion {#conclusion}
 
+The neighbours surprised her. Subreddits are not a little kinder to everyone who looks a bit like them: for most pairs, hostility stays the same. It is only with their closest family, the ones that share the same users, that they become really friendly. And even without the big drama subreddits, these close neighbours stay about twice as kind to each other as the most distant ones.
+
 Britney had started with a simple question: is Reddit toxic? After weeks of digging, she had three answers.
 
 Communities are kinder to those who look like them: the closer two subreddits are, the less hostile their links, especially between close neighbours. The way a community writes says a lot about how it behaves: the angry, "they"-focused voices of ideology and politics are also the ones that fight the most. And yet, hostility does not spread like a virus: even the loudest drama hub could not start an epidemic, and its victims stayed calm.
