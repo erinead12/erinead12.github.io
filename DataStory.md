@@ -32,7 +32,7 @@ Could it just be the big drama subreddits attacking everyone far away? Britney r
 
 {% include graphs/graph_homophily_robustness.html %}
 
-So yes, subreddits are nicer to the ones that look like them. They don't attack everyone else more, they just save their kindness for their own family.
+So yes, subreddits are nicer to the ones that look like them. They save their kindness for their own family.
 
 Britney worked hard. She needed a bit of rest, and decided to open her favourite (and famous) music app. As it was the beginning of December, she discovered a beautiful best-of of her music!
 
@@ -81,7 +81,7 @@ Digging deeper, Britney realized she could close her eyes and still guess which 
   <p class="guide__bubble">What are the different groups?</p>
 </div>
 
-To find out, Britney used LIWC, a tool that counts the words of a text by category such as angry words, swear, sad or anxious words, "I", "you", "they". Each of the active subreddits of her network got its own writing profile, telling how much more or less than an average subreddit it uses each kind of word. Then she let the K-means algorithm sort the subreddits into groups with similar profiles. She confirms that the algorithm only looks at the tone but never at the topic. For instance, it has no idea that r/nba is about basketball.
+To find out, Britney used LIWC, a tool that counts the words of a text by category such as angry words, swear, sad or anxious words, "I", "you", "they". Each of the active subreddits of her network got its own writing profile, telling how much more or less than an average subreddit it uses each kind of word. Then she let the K-means algorithm sort the subreddits into groups with similar profiles. The algorithm only looks at the tone, never at the topic. For instance, it has no idea that r/nba is about basketball.
 
 Different ways of writing came out:
 
@@ -95,17 +95,19 @@ Finally, a last one that we could call Personal / identity. It has 95 subreddits
 
 On this map, each dot is a subreddit, and two close dots write in a similar way. Tone alone was enough to put gaming and basketball side by side, while r/the_donald and r/mentalhealth ended up far apart. The groups overlap a bit at their borders: a subreddit there mixes two styles, so its group is a tendency more than a strict label.
 
-{% include graphs/graph_clusters_profile.html %}
-
 Looking at the map, Britney was surprised to find r/politics in the calm group.
 
 It makes sense. r/politics is a huge, general subreddit where people from every side meet, so its tone averages out. The smaller, more militant communities are the ones that sound angry.
+
+{% include graphs/graph_clusters_profile.html %}
+
+Writing angrily also goes with fighting more. In the Ideology / politics and Personal / identity groups, 17% of the links sent are negative, against 6% in the calm Shared interests group, and the Ideology / politics group is the most negative of all.
 
 #### Who fights whom?
 
 Britney wanted to see these angry voices in action. She looked for feuds. Those ones are pairs of subreddits that sent each other at least 10 negative links, with at least one of them in the Ideology / politics group. She found 275 of them.
 
-The biggest feuds are not random. They oppose communities built against each other: r/amrsucks and r/againstmensrights, r/exmuslim and r/islam, r/buttcoin and r/btc, r/gamerghazi and r/kotakuinaction. Some even seem to exist mainly to mock the other side.
+The biggest feuds of this group are not random. They oppose communities built against each other: r/amrsucks and r/againstmensrights, r/exmuslim and r/islam, r/buttcoin and r/btc, r/gamerghazi and r/kotakuinaction. Some even seem to exist mainly to mock the other side.
 
 But feuds rarely seem to be a fair fight. r/amrsucks sent 89 negative links to r/againstmensrights and only got 8 back. Only 49 of the 275 feuds are mutual, with both sides sending at least 3 negative links. In the other 226, one side attacks and the other barely answers, or never does.
 
@@ -175,17 +177,17 @@ In fact, when she looked closely at r/todayilearned (the subreddit attacked the 
 
 #### The Verdict
 
-Britney closed her laptop and leaned back, the glow of the charts fading in the quiet room. What had started as a late-night rabbit hole about word frequency and rank in Romeo and Juliet had led her all the way to the invisible architecture of the internet. That left her with a far more surprising truth than the one she expected to find.
+What had started as a late-night rabbit hole about word frequency and rank in Romeo and Juliet had led her all the way to the invisible architecture of the internet. That left her with a far more surprising truth than the one she expected to find.
 
 Does toxic language spread across Reddit like an epidemic? On paper, the classic SIR model makes it easy to believe it does: feed a network enough assumptions, and the curves will always look like a plague. Yet when Britney held those curves up against the messy reality of the data, the contagion vanished. The communities that seemed chronically "infected" weren't catching a fever from a single superspreader; they simply carried their own baseline hostility. And when the platform's loudest drama hub hit its absolute peak, its primary target didn't retaliate but stayed remarkably calm.
 
 ## Conclusion {#conclusion}
 
-The neighbours surprised her. Subreddits are not a little kinder to everyone who looks a bit like them: for most pairs, hostility stays the same. It is only with their closest family, the ones that share the same users, that they become really friendly. And even without the big drama subreddits, these close neighbours stay about twice as kind to each other as the most distant ones.
-
 Britney had started with a simple question: is Reddit toxic? After weeks of digging, she had three answers.
 
 Communities are kinder to those who look like them: the closer two subreddits are, the less hostile their links, especially between close neighbours. The way a community writes says a lot about how it behaves: the angry, "they"-focused voices of ideology and politics are also the ones that fight the most. And yet, hostility does not spread like a virus: even the loudest drama hub could not start an epidemic, and its victims stayed calm.
+
+The neighbours surprised her. Subreddits are not a little kinder to everyone who looks a bit like them: for most pairs, hostility stays the same. It is only with their closest family, the ones that share the same users, that they become really friendly. And even without the big drama subreddits, these close neighbours stay about twice as kind to each other as the most distant ones.
 
 Put together, these answers tell one story. Online toxicity is not a disease that jumps from one community to the next. It is a trait that each community carries, written into its tone and its habits.
 
