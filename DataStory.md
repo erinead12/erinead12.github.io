@@ -22,13 +22,11 @@ As she clicked from one niche board to the next, she noticed the tribal nature o
 
 To answer, Britney needed a way to measure how close two subreddits are. She used their users: two subreddits are neighbours if the same people post in both. For example, the closest neighbours of r/nba are r/lakers and r/warriors, and those of r/politics are r/politicaldiscussion and r/progressive. She then sorted all the links of her network into ten groups, from the most distant pairs to the closest ones, and counted how many of them were negative.
 
-{% include graphs/graph_clusters_users.html %}
-
-The next graph compares how close the two ends of each link are, for friendly links (green) and hostile ones (orange). Friendly links connect slightly closer subreddits on average, but the two curves overlap a lot: the difference only shows among very close pairs.
+The first graph compares how close the two ends of each link are, for friendly links (green) and hostile ones (orange). Friendly links connect slightly closer subreddits on average, but the two curves overlap a lot: the difference only shows among very close pairs.
 
 {% include graphs/graph_homophily_kde.html %}
 
-The graph after that shows, for each of the ten groups, the share of links that are negative.
+The second graph shows, for each of the ten groups, the share of links that are negative.
 
 {% include graphs/graph_homophily_deciles.html %}
 
