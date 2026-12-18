@@ -157,17 +157,19 @@ Even when she gave the "fever" four times longer to linger (keeping the 7-day tr
 
 Then she wondered: what if recovery isn't random, either? She tweaked the model again, declaring that a subreddit only "recovers" if it goes completely silent, meaning sending no negative links for 7 days (and later testing a 30-day quiet window). Suddenly, the curves told a very different story. With a 7-day quiet rule, communities stayed chronically "infected" before eventually cooling off. When she stretched the required silence to 30 days, the infected count stayed stubbornly high, revealing that many subreddits weren't catching a passing fever from r/subredditdrama, they just never stopped sending negative links in the first place.
 
+<div class="side-by-side">
 {% include graphs/graph_sir_4.html %}
-
 {% include graphs/graph_sir_5.html %}
+</div>
 
 #### The Control Test: Can Positivity Go Viral?
 
 To make sure she wasn't fooling herself, Britney checked a subreddit that didn't sit at the top of the negative spreaders: r/hailcorporate, running the exact same 7-day infection simulations on positive and neutral links instead. The plots showed a similar structural pattern of cascading connections, proving that what looked like "contagion" in the SIR curves might actually just be the normal background hum of Reddit's busiest communities talking to each other.
 
+<div class="side-by-side">
 {% include graphs/graph_sir_6.html %}
-
 {% include graphs/graph_sir_7.html %}
+</div>
 
 #### The Peak That Wasn't
 

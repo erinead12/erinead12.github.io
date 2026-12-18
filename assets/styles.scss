@@ -415,3 +415,10 @@ $reddit-dark: #1a1a1b;
     flex-basis: 100%;
   }
 }
+
+// Two graphs next to each other
+.side-by-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
