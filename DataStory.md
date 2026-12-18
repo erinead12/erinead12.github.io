@@ -145,11 +145,12 @@ One name dominated all communities in the dark-mode glow of her screen: r/subred
 
 First, Britney ran a classic theoretical SIR simulation starting from r/subredditdrama. She assumed a generous contagion: a 50% chance of transmission per negative exposure (β = 0.5) and an average recovery time of about a month (γ = 1/30). The resulting curve looked terrifyingly familiar: a steep drop in susceptible communities, a dramatic wave of infections, and a quick march toward saturation.
 
-{% include graphs/graph_sir_1.html %}
-
 But Britney was sceptical of pure probability. Real subreddits don't catch a virus just by rolling a dice; they show symptoms. So, she rebuilt her simulation with a stricter, data-driven rule: a targeted subreddit only counted as "infected" if it turned around and sent out its own negative link within 7 days of being hit. Under that rule, with a week-long recovery (γ = 1/7), the roaring wave collapsed into a quiet ripple. Most communities simply absorbed the hit and moved on.
 
+<div class="side-by-side">
+{% include graphs/graph_sir_1.html %}
 {% include graphs/graph_sir_2.html %}
+</div>
 
 Even when she gave the "fever" four times longer to linger (keeping the 7-day transmission window but stretching recovery out to a full month (γ = 1/30)), the outcome barely budged. The curve dragged out slightly longer as subreddits took more time to recover, yet the contagion still failed to spark a network-wide outbreak.
 
