@@ -190,7 +190,7 @@ In fact, when she looked closely at r/todayilearned (the subreddit attacked the 
 
 What had started as a late-night rabbit hole about word frequency and rank in Romeo and Juliet had led her all the way to the invisible architecture of the internet. That left her with a far more surprising truth than the one she expected to find.
 
-Does toxic language spread across Reddit like an epidemic? On paper, the classic SIR model makes it easy to believe it does: feed a network enough assumptions, and the curves will always look like a plague. Yet when Britney held those curves up against the messy reality of the data, the contagion vanished. The communities that seemed chronically "infected" weren't catching a fever from a single superspreader; they simply carried their own baseline hostility. And when the platform's loudest drama hub hit its absolute peak, its primary target didn't retaliate but stayed remarkably calm.
+Does toxic language spread across Reddit like an epidemic? On paper, the classic SIR model makes it easy to believe it does: feed a network enough assumptions, and the curves will always look like a plague. Yet when Britney compared these predictions with the actual data, the widespread contagion predicted by the simple SIR model failed to emerge. Instead, many communities continued sending negative links independently of any clear transmission from a single source. And when the platform's loudest drama hub hit its absolute peak, its primary target didn't retaliate but stayed remarkably calm.
 
 ## Conclusion {#conclusion}
 
